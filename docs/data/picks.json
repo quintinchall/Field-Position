@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 12,
- "generated_at": "2026-11-27T21:51+00:00",
+ "generated_at": "2026-11-28T20:48+00:00",
  "alt_label": "Elo",
  "source": "nflverse schedule and lines, The Odds API live lines, Elo from nflverse results",
  "games": [
@@ -136,12 +136,12 @@
    "kickoff": "2026-11-27T15:00",
    "away": "DEN",
    "home": "PIT",
-   "away_record": "8-2",
-   "home_record": "6-4",
-   "spread_home": -14.5,
-   "ml_home": -2500,
-   "ml_away": 1000,
-   "status": "scheduled",
+   "away_record": "8-3",
+   "home_record": "7-4",
+   "spread_home": 4.5,
+   "ml_home": 198.0,
+   "ml_away": -239.0,
+   "status": "final",
    "neutral": false,
    "injuries": {
     "DEN": [
@@ -152,18 +152,19 @@
      "Ben Skowronek (WR) out"
     ]
    },
-   "alt_p_home": 0.3924,
+   "alt_p_home": 0.5043,
    "open_spread_home": 2.5,
-   "p_home": 0.9136,
-   "pick": "PIT",
-   "pick_prob": 0.9136,
-   "yard": 9,
+   "p_home": 0.3225,
+   "pick": "DEN",
+   "pick_prob": 0.6775,
+   "yard": 32,
    "notes": [
     {
      "kind": "move",
-     "text": "Line flipped: opened PIT +2.5, now PIT -14.5. Money came in on PIT."
+     "text": "Moved 2 pts toward DEN since open (PIT +2.5 to PIT +4.5)."
     }
-   ]
+   ],
+   "winner": "PIT"
   },
   {
    "id": "2026_12_ATL_MIN",
@@ -177,7 +178,17 @@
    "ml_away": 260,
    "status": "scheduled",
    "neutral": false,
-   "injuries": {},
+   "injuries": {
+    "ATL": [
+     "Zachariah Branch (WR) out",
+     "Jahan Dotson (WR) out",
+     "Billy Bowman Jr. (CB) out"
+    ],
+    "MIN": [
+     "Jordan Addison (WR) out",
+     "Isaiah Rodgers (CB) out"
+    ]
+   },
    "alt_p_home": 0.7753,
    "open_spread_home": -7.0,
    "p_home": 0.7335,
@@ -195,15 +206,21 @@
    "home_record": "4-6",
    "spread_home": -6.5,
    "ml_home": -310,
-   "ml_away": 251,
+   "ml_away": 250,
    "status": "scheduled",
    "neutral": false,
-   "injuries": {},
+   "injuries": {
+    "HOU": [
+     "Kayshon Boutte (WR) out",
+     "Danielle Hunter (DE) out",
+     "Brevin Jordan (TE) out"
+    ]
+   },
    "alt_p_home": 0.6815,
    "open_spread_home": -6.5,
-   "p_home": 0.7263,
+   "p_home": 0.7258,
    "pick": "HOU",
-   "pick_prob": 0.7263,
+   "pick_prob": 0.7258,
    "yard": 27,
    "notes": []
   },
@@ -214,17 +231,24 @@
    "home": "CIN",
    "away_record": "3-7",
    "home_record": "7-3",
-   "spread_home": -10.0,
-   "ml_home": -565,
+   "spread_home": -9.5,
+   "ml_home": -560,
    "ml_away": 425,
    "status": "scheduled",
    "neutral": false,
-   "injuries": {},
+   "injuries": {
+    "NO": [
+     "Juwan Johnson (TE) out"
+    ],
+    "CIN": [
+     "Jalen Davis (CB) doubtful"
+    ]
+   },
    "alt_p_home": 0.8014,
    "open_spread_home": -10.0,
-   "p_home": 0.8169,
+   "p_home": 0.8167,
    "pick": "CIN",
-   "pick_prob": 0.8169,
+   "pick_prob": 0.8167,
    "yard": 18,
    "notes": []
   },
@@ -236,17 +260,23 @@
    "away_record": "6-3-1",
    "home_record": "3-8",
    "spread_home": 5.5,
-   "ml_home": 225,
-   "ml_away": -275,
+   "ml_home": 215,
+   "ml_away": -260,
    "status": "scheduled",
    "neutral": false,
-   "injuries": {},
+   "injuries": {
+    "IND": [
+     "Will Mallory (TE) out",
+     "Seth McGowan (RB) out",
+     "Charvarius Ward (CB) out"
+    ]
+   },
    "alt_p_home": 0.399,
    "open_spread_home": 6.5,
-   "p_home": 0.2956,
+   "p_home": 0.3053,
    "pick": "NYG",
-   "pick_prob": 0.7044,
-   "yard": 30,
+   "pick_prob": 0.6947,
+   "yard": 31,
    "notes": [
     {
      "kind": "move",
@@ -262,16 +292,24 @@
    "away_record": "3-8",
    "home_record": "1-9",
    "spread_home": 5.5,
-   "ml_home": 200,
+   "ml_home": 203,
    "ml_away": -245,
    "status": "scheduled",
    "neutral": false,
-   "injuries": {},
+   "injuries": {
+    "NYJ": [
+     "Omar Cooper Jr. (WR) out"
+    ],
+    "MIA": [
+     "Julius Brents (CB) out",
+     "Jared Wayne (WR) out"
+    ]
+   },
    "alt_p_home": 0.566,
    "open_spread_home": 3.5,
-   "p_home": 0.3194,
+   "p_home": 0.3173,
    "pick": "NYJ",
-   "pick_prob": 0.6806,
+   "pick_prob": 0.6827,
    "yard": 32,
    "notes": [
     {
@@ -288,17 +326,26 @@
    "away_record": "1-9",
    "home_record": "7-3",
    "spread_home": -14.0,
-   "ml_home": -1000,
-   "ml_away": 661,
+   "ml_home": -1050,
+   "ml_away": 680,
    "status": "scheduled",
    "neutral": false,
-   "injuries": {},
+   "injuries": {
+    "TEN": [
+     "Cordale Flott (CB) out"
+    ],
+    "JAX": [
+     "Parker Washington (WR) out",
+     "Bhayshul Tuten (RB) out",
+     "BJ Green II (DE) out"
+    ]
+   },
    "alt_p_home": 0.9002,
    "open_spread_home": -14.5,
-   "p_home": 0.8737,
+   "p_home": 0.8769,
    "pick": "JAX",
-   "pick_prob": 0.8737,
-   "yard": 13,
+   "pick_prob": 0.8769,
+   "yard": 12,
    "notes": []
   },
   {
@@ -308,22 +355,33 @@
    "home": "LAC",
    "away_record": "5-5",
    "home_record": "1-9",
-   "spread_home": 2.5,
-   "ml_home": 120,
-   "ml_away": -140,
+   "spread_home": 3.0,
+   "ml_home": 132,
+   "ml_away": -155,
    "status": "scheduled",
    "neutral": false,
-   "injuries": {},
+   "injuries": {
+    "NE": [
+     "Drake Maye (QB) out",
+     "Romeo Doubs (WR) out",
+     "Carlton Davis III (CB) out"
+    ],
+    "LAC": [
+     "Justin Herbert (QB) out",
+     "Keaton Mitchell (RB) out",
+     "Brenen Thompson (WR) doubtful"
+    ]
+   },
    "alt_p_home": 0.3566,
    "open_spread_home": -1.0,
-   "p_home": 0.438,
+   "p_home": 0.4149,
    "pick": "NE",
-   "pick_prob": 0.562,
-   "yard": 44,
+   "pick_prob": 0.5851,
+   "yard": 41,
    "notes": [
     {
      "kind": "move",
-     "text": "Line flipped: opened LAC -1, now LAC +2.5. Money came in on NE."
+     "text": "Line flipped: opened LAC -1, now LAC +3. Money came in on NE."
     }
    ]
   },
@@ -334,19 +392,28 @@
    "home": "SF",
    "away_record": "6-4",
    "home_record": "9-1",
-   "spread_home": -2.5,
-   "ml_home": -137,
-   "ml_away": 117,
+   "spread_home": 1.0,
+   "ml_home": 100,
+   "ml_away": -120,
    "status": "scheduled",
    "neutral": false,
-   "injuries": {},
+   "injuries": {
+    "SF": [
+     "Brock Purdy (QB) out",
+     "Jordan Watkins (WR) out"
+    ]
+   },
    "alt_p_home": 0.6252,
    "open_spread_home": -3.0,
-   "p_home": 0.5564,
-   "pick": "SF",
-   "pick_prob": 0.5564,
-   "yard": 44,
+   "p_home": 0.4783,
+   "pick": "SEA",
+   "pick_prob": 0.5217,
+   "yard": 48,
    "notes": [
+    {
+     "kind": "move",
+     "text": "Line flipped: opened SF -3, now SF +1. Money came in on SEA."
+    },
     {
      "kind": "flip",
      "text": "Coin flip. In a confidence pool this belongs in a low-point slot."
@@ -365,7 +432,14 @@
    "ml_away": -335,
    "status": "scheduled",
    "neutral": false,
-   "injuries": {},
+   "injuries": {
+    "WAS": [
+     "Amik Robertson (CB) out"
+    ],
+    "ARI": [
+     "Carson Beck (QB) out"
+    ]
+   },
    "alt_p_home": 0.4163,
    "open_spread_home": 7.5,
    "p_home": 0.2598,
@@ -387,16 +461,20 @@
    "away_record": "4-7",
    "home_record": "6-4",
    "spread_home": -4.5,
-   "ml_home": -233,
+   "ml_home": -235,
    "ml_away": 190,
    "status": "scheduled",
    "neutral": false,
-   "injuries": {},
+   "injuries": {
+    "CLE": [
+     "Derek Barnett (DE) out"
+    ]
+   },
    "alt_p_home": 0.6571,
    "open_spread_home": -4.5,
-   "p_home": 0.6699,
+   "p_home": 0.6704,
    "pick": "CLE",
-   "pick_prob": 0.6699,
+   "pick_prob": 0.6704,
    "yard": 33,
    "notes": []
   },
@@ -408,24 +486,24 @@
    "away_record": "5-5",
    "home_record": "3-7",
    "spread_home": -3.0,
-   "ml_home": -161,
-   "ml_away": 135,
+   "ml_home": -165,
+   "ml_away": 138,
    "status": "scheduled",
    "neutral": false,
    "injuries": {},
    "alt_p_home": 0.5968,
    "open_spread_home": -3.0,
-   "p_home": 0.5918,
+   "p_home": 0.5971,
    "pick": "TB",
-   "pick_prob": 0.5918,
-   "yard": 41,
+   "pick_prob": 0.5971,
+   "yard": 40,
    "notes": []
   }
  ],
  "record": {
   "season": 2026,
   "w": 54,
-  "l": 19,
+  "l": 20,
   "weeks": [
    {
     "week": 6,
@@ -455,7 +533,7 @@
    {
     "week": 12,
     "w": 3,
-    "l": 1
+    "l": 2
    }
   ]
  },
