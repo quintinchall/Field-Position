@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 12,
- "generated_at": "2026-11-28T20:48+00:00",
+ "generated_at": "2026-11-29T21:23+00:00",
  "alt_label": "Elo",
  "source": "nflverse schedule and lines, The Odds API live lines, Elo from nflverse results",
  "games": [
@@ -171,12 +171,12 @@
    "kickoff": "2026-11-29T13:00",
    "away": "ATL",
    "home": "MIN",
-   "away_record": "3-7",
-   "home_record": "7-3",
-   "spread_home": -7.0,
-   "ml_home": -325,
-   "ml_away": 260,
-   "status": "scheduled",
+   "away_record": "3-8",
+   "home_record": "8-3",
+   "spread_home": -6.5,
+   "ml_home": -316.0,
+   "ml_away": 256.0,
+   "status": "final",
    "neutral": false,
    "injuries": {
     "ATL": [
@@ -189,13 +189,14 @@
      "Isaiah Rodgers (CB) out"
     ]
    },
-   "alt_p_home": 0.7753,
+   "alt_p_home": 0.7967,
    "open_spread_home": -7.0,
-   "p_home": 0.7335,
+   "p_home": 0.73,
    "pick": "MIN",
-   "pick_prob": 0.7335,
+   "pick_prob": 0.73,
    "yard": 27,
-   "notes": []
+   "notes": [],
+   "winner": "MIN"
   },
   {
    "id": "2026_12_BAL_HOU",
@@ -204,9 +205,9 @@
    "home": "HOU",
    "away_record": "4-7",
    "home_record": "4-6",
-   "spread_home": -6.5,
-   "ml_home": -310,
-   "ml_away": 250,
+   "spread_home": 2.5,
+   "ml_home": -400,
+   "ml_away": 285,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -218,23 +219,28 @@
    },
    "alt_p_home": 0.6815,
    "open_spread_home": -6.5,
-   "p_home": 0.7258,
+   "p_home": 0.7549,
    "pick": "HOU",
-   "pick_prob": 0.7258,
-   "yard": 27,
-   "notes": []
+   "pick_prob": 0.7549,
+   "yard": 25,
+   "notes": [
+    {
+     "kind": "move",
+     "text": "Line flipped: opened HOU -6.5, now HOU +2.5. Money came in on BAL."
+    }
+   ]
   },
   {
    "id": "2026_12_NO_CIN",
    "kickoff": "2026-11-29T13:00",
    "away": "NO",
    "home": "CIN",
-   "away_record": "3-7",
-   "home_record": "7-3",
+   "away_record": "3-8",
+   "home_record": "8-3",
    "spread_home": -9.5,
-   "ml_home": -560,
-   "ml_away": 425,
-   "status": "scheduled",
+   "ml_home": -490.0,
+   "ml_away": 378.0,
+   "status": "final",
    "neutral": false,
    "injuries": {
     "NO": [
@@ -244,25 +250,26 @@
      "Jalen Davis (CB) doubtful"
     ]
    },
-   "alt_p_home": 0.8014,
+   "alt_p_home": 0.8167,
    "open_spread_home": -10.0,
-   "p_home": 0.8167,
+   "p_home": 0.7988,
    "pick": "CIN",
-   "pick_prob": 0.8167,
-   "yard": 18,
-   "notes": []
+   "pick_prob": 0.7988,
+   "yard": 20,
+   "notes": [],
+   "winner": "CIN"
   },
   {
    "id": "2026_12_NYG_IND",
    "kickoff": "2026-11-29T13:00",
    "away": "NYG",
    "home": "IND",
-   "away_record": "6-3-1",
-   "home_record": "3-8",
-   "spread_home": 5.5,
-   "ml_home": 215,
-   "ml_away": -260,
-   "status": "scheduled",
+   "away_record": "7-3-1",
+   "home_record": "3-9",
+   "spread_home": 4.5,
+   "ml_home": 192.0,
+   "ml_away": -232.0,
+   "status": "final",
    "neutral": false,
    "injuries": {
     "IND": [
@@ -271,18 +278,19 @@
      "Charvarius Ward (CB) out"
     ]
    },
-   "alt_p_home": 0.399,
+   "alt_p_home": 0.3652,
    "open_spread_home": 6.5,
-   "p_home": 0.3053,
+   "p_home": 0.3289,
    "pick": "NYG",
-   "pick_prob": 0.6947,
-   "yard": 31,
+   "pick_prob": 0.6711,
+   "yard": 33,
    "notes": [
     {
      "kind": "move",
-     "text": "Moved 1 pt toward IND since open (IND +6.5 to IND +5.5)."
+     "text": "Moved 2 pts toward IND since open (IND +6.5 to IND +4.5)."
     }
-   ]
+   ],
+   "winner": "NYG"
   },
   {
    "id": "2026_12_NYJ_MIA",
@@ -291,9 +299,9 @@
    "home": "MIA",
    "away_record": "3-8",
    "home_record": "1-9",
-   "spread_home": 5.5,
-   "ml_home": 203,
-   "ml_away": -245,
+   "spread_home": 11.5,
+   "ml_home": 246.0,
+   "ml_away": -304.0,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -307,14 +315,14 @@
    },
    "alt_p_home": 0.566,
    "open_spread_home": 3.5,
-   "p_home": 0.3173,
+   "p_home": 0.2775,
    "pick": "NYJ",
-   "pick_prob": 0.6827,
-   "yard": 32,
+   "pick_prob": 0.7225,
+   "yard": 28,
    "notes": [
     {
      "kind": "move",
-     "text": "Moved 2 pts toward NYJ since open (MIA +3.5 to MIA +5.5)."
+     "text": "Moved 8 pts toward NYJ since open (MIA +3.5 to MIA +11.5)."
     }
    ]
   },
@@ -323,12 +331,12 @@
    "kickoff": "2026-11-29T13:00",
    "away": "TEN",
    "home": "JAX",
-   "away_record": "1-9",
-   "home_record": "7-3",
-   "spread_home": -14.0,
-   "ml_home": -1050,
-   "ml_away": 680,
-   "status": "scheduled",
+   "away_record": "1-10",
+   "home_record": "8-3",
+   "spread_home": -13.5,
+   "ml_home": -1040.0,
+   "ml_away": 670.0,
+   "status": "final",
    "neutral": false,
    "injuries": {
     "TEN": [
@@ -340,13 +348,19 @@
      "BJ Green II (DE) out"
     ]
    },
-   "alt_p_home": 0.9002,
+   "alt_p_home": 0.9052,
    "open_spread_home": -14.5,
-   "p_home": 0.8769,
+   "p_home": 0.8754,
    "pick": "JAX",
-   "pick_prob": 0.8769,
+   "pick_prob": 0.8754,
    "yard": 12,
-   "notes": []
+   "notes": [
+    {
+     "kind": "move",
+     "text": "Moved 1 pt toward TEN since open (JAX -14.5 to JAX -13.5)."
+    }
+   ],
+   "winner": "JAX"
   },
   {
    "id": "2026_12_NE_LAC",
@@ -355,9 +369,9 @@
    "home": "LAC",
    "away_record": "5-5",
    "home_record": "1-9",
-   "spread_home": 3.0,
-   "ml_home": 132,
-   "ml_away": -155,
+   "spread_home": 3.5,
+   "ml_home": 154,
+   "ml_away": -200,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -374,14 +388,14 @@
    },
    "alt_p_home": 0.3566,
    "open_spread_home": -1.0,
-   "p_home": 0.4149,
+   "p_home": 0.3713,
    "pick": "NE",
-   "pick_prob": 0.5851,
-   "yard": 41,
+   "pick_prob": 0.6287,
+   "yard": 37,
    "notes": [
     {
      "kind": "move",
-     "text": "Line flipped: opened LAC -1, now LAC +3. Money came in on NE."
+     "text": "Line flipped: opened LAC -1, now LAC +3.5. Money came in on NE."
     }
    ]
   },
@@ -393,8 +407,8 @@
    "away_record": "6-4",
    "home_record": "9-1",
    "spread_home": 1.0,
-   "ml_home": 100,
-   "ml_away": -120,
+   "ml_home": -102,
+   "ml_away": -116,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -405,9 +419,9 @@
    },
    "alt_p_home": 0.6252,
    "open_spread_home": -3.0,
-   "p_home": 0.4783,
+   "p_home": 0.4846,
    "pick": "SEA",
-   "pick_prob": 0.5217,
+   "pick_prob": 0.5154,
    "yard": 48,
    "notes": [
     {
@@ -427,9 +441,9 @@
    "home": "ARI",
    "away_record": "4-5-1",
    "home_record": "3-8",
-   "spread_home": 6.5,
-   "ml_home": 270,
-   "ml_away": -335,
+   "spread_home": 6.0,
+   "ml_home": 241,
+   "ml_away": -295,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -442,14 +456,14 @@
    },
    "alt_p_home": 0.4163,
    "open_spread_home": 7.5,
-   "p_home": 0.2598,
+   "p_home": 0.282,
    "pick": "WAS",
-   "pick_prob": 0.7402,
-   "yard": 26,
+   "pick_prob": 0.718,
+   "yard": 28,
    "notes": [
     {
      "kind": "move",
-     "text": "Moved 1 pt toward ARI since open (ARI +7.5 to ARI +6.5)."
+     "text": "Moved 1.5 pts toward ARI since open (ARI +7.5 to ARI +6)."
     }
    ]
   },
@@ -460,9 +474,9 @@
    "home": "CLE",
    "away_record": "4-7",
    "home_record": "6-4",
-   "spread_home": -4.5,
-   "ml_home": -235,
-   "ml_away": 190,
+   "spread_home": -6.0,
+   "ml_home": -250,
+   "ml_away": 207,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -472,11 +486,16 @@
    },
    "alt_p_home": 0.6571,
    "open_spread_home": -4.5,
-   "p_home": 0.6704,
+   "p_home": 0.6868,
    "pick": "CLE",
-   "pick_prob": 0.6704,
-   "yard": 33,
-   "notes": []
+   "pick_prob": 0.6868,
+   "yard": 31,
+   "notes": [
+    {
+     "kind": "move",
+     "text": "Moved 1.5 pts toward CLE since open (CLE -4.5 to CLE -6)."
+    }
+   ]
   },
   {
    "id": "2026_12_CAR_TB",
@@ -486,23 +505,28 @@
    "away_record": "5-5",
    "home_record": "3-7",
    "spread_home": -3.0,
-   "ml_home": -165,
-   "ml_away": 138,
+   "ml_home": -170,
+   "ml_away": 146,
    "status": "scheduled",
    "neutral": false,
-   "injuries": {},
+   "injuries": {
+    "TB": [
+     "Josh Hayes (CB) out",
+     "Benjamin Morrison (CB) out"
+    ]
+   },
    "alt_p_home": 0.5968,
    "open_spread_home": -3.0,
-   "p_home": 0.5971,
+   "p_home": 0.6077,
    "pick": "TB",
-   "pick_prob": 0.5971,
-   "yard": 40,
+   "pick_prob": 0.6077,
+   "yard": 39,
    "notes": []
   }
  ],
  "record": {
   "season": 2026,
-  "w": 54,
+  "w": 58,
   "l": 20,
   "weeks": [
    {
@@ -532,7 +556,7 @@
    },
    {
     "week": 12,
-    "w": 3,
+    "w": 7,
     "l": 2
    }
   ]
