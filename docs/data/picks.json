@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 12,
- "generated_at": "2026-11-29T22:52+00:00",
+ "generated_at": "2026-11-29T23:05+00:00",
  "alt_label": "Elo",
  "source": "nflverse schedule and lines, The Odds API live lines, Elo from nflverse results",
  "games": [
@@ -366,9 +366,9 @@
    "home": "LAC",
    "away_record": "5-5",
    "home_record": "1-9",
-   "spread_home": 16.5,
-   "ml_home": 1500,
-   "ml_away": -5000,
+   "spread_home": 18.5,
+   "ml_home": 2800,
+   "ml_away": -15000,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -385,14 +385,14 @@
    },
    "alt_p_home": 0.3566,
    "open_spread_home": -1.0,
-   "p_home": 0.0599,
+   "p_home": 0.0335,
    "pick": "NE",
-   "pick_prob": 0.9401,
-   "yard": 6,
+   "pick_prob": 0.9665,
+   "yard": 3,
    "notes": [
     {
      "kind": "move",
-     "text": "Line flipped: opened LAC -1, now LAC +16.5. Money came in on NE."
+     "text": "Line flipped: opened LAC -1, now LAC +18.5. Money came in on NE."
     }
    ]
   },
@@ -404,8 +404,8 @@
    "away_record": "6-4",
    "home_record": "9-1",
    "spread_home": 14.0,
-   "ml_home": 1000,
-   "ml_away": -2000,
+   "ml_home": 900,
+   "ml_away": -2500,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -416,9 +416,9 @@
    },
    "alt_p_home": 0.6252,
    "open_spread_home": -3.0,
-   "p_home": 0.0871,
+   "p_home": 0.0942,
    "pick": "SEA",
-   "pick_prob": 0.9129,
+   "pick_prob": 0.9058,
    "yard": 9,
    "notes": [
     {
@@ -434,9 +434,9 @@
    "home": "ARI",
    "away_record": "4-5-1",
    "home_record": "3-8",
-   "spread_home": 3.5,
-   "ml_home": 220,
-   "ml_away": -286,
+   "spread_home": 3.0,
+   "ml_home": 150,
+   "ml_away": -200,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -449,14 +449,14 @@
    },
    "alt_p_home": 0.4163,
    "open_spread_home": 7.5,
-   "p_home": 0.2966,
+   "p_home": 0.375,
    "pick": "WAS",
-   "pick_prob": 0.7034,
-   "yard": 30,
+   "pick_prob": 0.625,
+   "yard": 38,
    "notes": [
     {
      "kind": "move",
-     "text": "Moved 4 pts toward ARI since open (ARI +7.5 to ARI +3.5)."
+     "text": "Moved 4.5 pts toward ARI since open (ARI +7.5 to ARI +3)."
     }
    ]
   },
@@ -469,7 +469,7 @@
    "home_record": "6-4",
    "spread_home": -6.0,
    "ml_home": -265,
-   "ml_away": 215,
+   "ml_away": 216,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -479,9 +479,9 @@
    },
    "alt_p_home": 0.6571,
    "open_spread_home": -4.5,
-   "p_home": 0.6958,
+   "p_home": 0.6964,
    "pick": "CLE",
-   "pick_prob": 0.6958,
+   "pick_prob": 0.6964,
    "yard": 30,
    "notes": [
     {
