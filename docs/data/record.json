@@ -616,7 +616,8 @@
     "home": "HOU",
     "pick": "HOU",
     "prob": 0.7258,
-    "locked_at": "2026-11-28T20:48+00:00"
+    "locked_at": "2026-11-28T20:48+00:00",
+    "winner": "HOU"
    },
    "2026_12_NO_CIN": {
     "away": "NO",
@@ -639,7 +640,8 @@
     "home": "MIA",
     "pick": "NYJ",
     "prob": 0.6827,
-    "locked_at": "2026-11-28T20:48+00:00"
+    "locked_at": "2026-11-28T20:48+00:00",
+    "winner": "NYJ"
    },
    "2026_12_TEN_JAX": {
     "away": "TEN",
@@ -674,15 +676,15 @@
     "away": "LV",
     "home": "CLE",
     "pick": "CLE",
-    "prob": 0.6868,
-    "locked_at": "2026-11-29T21:23+00:00"
+    "prob": 0.6958,
+    "locked_at": "2026-11-29T22:52+00:00"
    },
    "2026_12_CAR_TB": {
     "away": "CAR",
     "home": "TB",
     "pick": "TB",
     "prob": 0.6077,
-    "locked_at": "2026-11-29T21:23+00:00"
+    "locked_at": "2026-11-29T22:52+00:00"
    }
   }
  }
