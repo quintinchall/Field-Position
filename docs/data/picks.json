@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 12,
- "generated_at": "2026-11-30T01:55+00:00",
+ "generated_at": "2026-11-30T04:31+00:00",
  "alt_label": "Elo",
  "source": "nflverse schedule and lines, The Odds API live lines, Elo from nflverse results",
  "games": [
@@ -472,30 +472,31 @@
    "kickoff": "2026-11-29T20:20",
    "away": "LV",
    "home": "CLE",
-   "away_record": "4-7",
-   "home_record": "6-4",
-   "spread_home": -3.5,
-   "ml_home": -220,
-   "ml_away": 175,
-   "status": "scheduled",
+   "away_record": "5-7",
+   "home_record": "6-5",
+   "spread_home": 2.5,
+   "ml_home": 250,
+   "ml_away": -335,
+   "status": "final",
    "neutral": false,
    "injuries": {
     "CLE": [
      "Derek Barnett (DE) out"
     ]
    },
-   "alt_p_home": 0.6571,
+   "alt_p_home": 0.6057,
    "open_spread_home": -4.5,
-   "p_home": 0.6541,
-   "pick": "CLE",
-   "pick_prob": 0.6541,
-   "yard": 35,
+   "p_home": 0.2706,
+   "pick": "LV",
+   "pick_prob": 0.7294,
+   "yard": 27,
    "notes": [
     {
      "kind": "move",
-     "text": "Moved 1 pt toward LV since open (CLE -4.5 to CLE -3.5)."
+     "text": "Line flipped: opened CLE -4.5, now CLE +2.5. Money came in on LV."
     }
-   ]
+   ],
+   "winner": "LV"
   },
   {
    "id": "2026_12_CAR_TB",
@@ -504,9 +505,9 @@
    "home": "TB",
    "away_record": "5-5",
    "home_record": "3-7",
-   "spread_home": -3.0,
-   "ml_home": -173,
-   "ml_away": 148,
+   "spread_home": -3.5,
+   "ml_home": -190,
+   "ml_away": 155,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -517,17 +518,17 @@
    },
    "alt_p_home": 0.5968,
    "open_spread_home": -3.0,
-   "p_home": 0.6111,
+   "p_home": 0.6256,
    "pick": "TB",
-   "pick_prob": 0.6111,
-   "yard": 39,
+   "pick_prob": 0.6256,
+   "yard": 37,
    "notes": []
   }
  ],
  "record": {
   "season": 2026,
   "w": 62,
-  "l": 21,
+  "l": 22,
   "weeks": [
    {
     "week": 6,
@@ -557,7 +558,7 @@
    {
     "week": 12,
     "w": 11,
-    "l": 3
+    "l": 4
    }
   ]
  },
