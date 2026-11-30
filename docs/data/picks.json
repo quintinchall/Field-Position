@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 12,
- "generated_at": "2026-11-30T04:31+00:00",
+ "generated_at": "2026-11-30T07:23+00:00",
  "alt_label": "Elo",
  "source": "nflverse schedule and lines, The Odds API live lines, Elo from nflverse results",
  "games": [
@@ -474,9 +474,9 @@
    "home": "CLE",
    "away_record": "5-7",
    "home_record": "6-5",
-   "spread_home": 2.5,
-   "ml_home": 250,
-   "ml_away": -335,
+   "spread_home": -6.5,
+   "ml_home": -279.0,
+   "ml_away": 228.0,
    "status": "final",
    "neutral": false,
    "injuries": {
@@ -486,14 +486,14 @@
    },
    "alt_p_home": 0.6057,
    "open_spread_home": -4.5,
-   "p_home": 0.2706,
-   "pick": "LV",
-   "pick_prob": 0.7294,
-   "yard": 27,
+   "p_home": 0.7071,
+   "pick": "CLE",
+   "pick_prob": 0.7071,
+   "yard": 29,
    "notes": [
     {
      "kind": "move",
-     "text": "Line flipped: opened CLE -4.5, now CLE +2.5. Money came in on LV."
+     "text": "Moved 2 pts toward CLE since open (CLE -4.5 to CLE -6.5)."
     }
    ],
    "winner": "LV"
@@ -505,9 +505,9 @@
    "home": "TB",
    "away_record": "5-5",
    "home_record": "3-7",
-   "spread_home": -3.5,
+   "spread_home": -3.0,
    "ml_home": -190,
-   "ml_away": 155,
+   "ml_away": 156,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -518,9 +518,9 @@
    },
    "alt_p_home": 0.5968,
    "open_spread_home": -3.0,
-   "p_home": 0.6256,
+   "p_home": 0.6265,
    "pick": "TB",
-   "pick_prob": 0.6256,
+   "pick_prob": 0.6265,
    "yard": 37,
    "notes": []
   }
