@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 12,
- "generated_at": "2026-11-29T23:05+00:00",
+ "generated_at": "2026-11-30T01:37+00:00",
  "alt_label": "Elo",
  "source": "nflverse schedule and lines, The Odds API live lines, Elo from nflverse results",
  "games": [
@@ -364,12 +364,12 @@
    "kickoff": "2026-11-29T16:05",
    "away": "NE",
    "home": "LAC",
-   "away_record": "5-5",
-   "home_record": "1-9",
-   "spread_home": 18.5,
-   "ml_home": 2800,
-   "ml_away": -15000,
-   "status": "scheduled",
+   "away_record": "6-5",
+   "home_record": "1-10",
+   "spread_home": 3.0,
+   "ml_home": 150.0,
+   "ml_away": -178.0,
+   "status": "final",
    "neutral": false,
    "injuries": {
     "NE": [
@@ -383,30 +383,31 @@
      "Brenen Thompson (WR) doubtful"
     ]
    },
-   "alt_p_home": 0.3566,
+   "alt_p_home": 0.3003,
    "open_spread_home": -1.0,
-   "p_home": 0.0335,
+   "p_home": 0.3845,
    "pick": "NE",
-   "pick_prob": 0.9665,
-   "yard": 3,
+   "pick_prob": 0.6155,
+   "yard": 38,
    "notes": [
     {
      "kind": "move",
-     "text": "Line flipped: opened LAC -1, now LAC +18.5. Money came in on NE."
+     "text": "Line flipped: opened LAC -1, now LAC +3. Money came in on NE."
     }
-   ]
+   ],
+   "winner": "NE"
   },
   {
    "id": "2026_12_SEA_SF",
    "kickoff": "2026-11-29T16:25",
    "away": "SEA",
    "home": "SF",
-   "away_record": "6-4",
-   "home_record": "9-1",
-   "spread_home": 14.0,
-   "ml_home": 900,
-   "ml_away": -2500,
-   "status": "scheduled",
+   "away_record": "6-5",
+   "home_record": "10-1",
+   "spread_home": 1.5,
+   "ml_home": -102.0,
+   "ml_away": -115.0,
+   "status": "final",
    "neutral": false,
    "injuries": {
     "SF": [
@@ -414,30 +415,35 @@
      "Jordan Watkins (WR) out"
     ]
    },
-   "alt_p_home": 0.6252,
+   "alt_p_home": 0.6517,
    "open_spread_home": -3.0,
-   "p_home": 0.0942,
+   "p_home": 0.4856,
    "pick": "SEA",
-   "pick_prob": 0.9058,
-   "yard": 9,
+   "pick_prob": 0.5144,
+   "yard": 49,
    "notes": [
     {
      "kind": "move",
-     "text": "Line flipped: opened SF -3, now SF +14. Money came in on SEA."
+     "text": "Line flipped: opened SF -3, now SF +1.5. Money came in on SEA."
+    },
+    {
+     "kind": "flip",
+     "text": "Coin flip. In a confidence pool this belongs in a low-point slot."
     }
-   ]
+   ],
+   "winner": "SF"
   },
   {
    "id": "2026_12_WAS_ARI",
    "kickoff": "2026-11-29T16:25",
    "away": "WAS",
    "home": "ARI",
-   "away_record": "4-5-1",
-   "home_record": "3-8",
-   "spread_home": 3.0,
-   "ml_home": 150,
-   "ml_away": -200,
-   "status": "scheduled",
+   "away_record": "5-5-1",
+   "home_record": "3-9",
+   "spread_home": 6.0,
+   "ml_home": 252.0,
+   "ml_away": -310.0,
+   "status": "final",
    "neutral": false,
    "injuries": {
     "WAS": [
@@ -447,18 +453,19 @@
      "Carson Beck (QB) out"
     ]
    },
-   "alt_p_home": 0.4163,
+   "alt_p_home": 0.3631,
    "open_spread_home": 7.5,
-   "p_home": 0.375,
+   "p_home": 0.2731,
    "pick": "WAS",
-   "pick_prob": 0.625,
-   "yard": 38,
+   "pick_prob": 0.7269,
+   "yard": 27,
    "notes": [
     {
      "kind": "move",
-     "text": "Moved 4.5 pts toward ARI since open (ARI +7.5 to ARI +3)."
+     "text": "Moved 1.5 pts toward ARI since open (ARI +7.5 to ARI +6)."
     }
-   ]
+   ],
+   "winner": "WAS"
   },
   {
    "id": "2026_12_LV_CLE",
@@ -467,9 +474,9 @@
    "home": "CLE",
    "away_record": "4-7",
    "home_record": "6-4",
-   "spread_home": -6.0,
-   "ml_home": -265,
-   "ml_away": 216,
+   "spread_home": -6.5,
+   "ml_home": -285,
+   "ml_away": 225,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -479,14 +486,14 @@
    },
    "alt_p_home": 0.6571,
    "open_spread_home": -4.5,
-   "p_home": 0.6964,
+   "p_home": 0.7064,
    "pick": "CLE",
-   "pick_prob": 0.6964,
-   "yard": 30,
+   "pick_prob": 0.7064,
+   "yard": 29,
    "notes": [
     {
      "kind": "move",
-     "text": "Moved 1.5 pts toward CLE since open (CLE -4.5 to CLE -6)."
+     "text": "Moved 2 pts toward CLE since open (CLE -4.5 to CLE -6.5)."
     }
    ]
   },
@@ -498,8 +505,8 @@
    "away_record": "5-5",
    "home_record": "3-7",
    "spread_home": -3.0,
-   "ml_home": -170,
-   "ml_away": 146,
+   "ml_home": -173,
+   "ml_away": 148,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -510,17 +517,17 @@
    },
    "alt_p_home": 0.5968,
    "open_spread_home": -3.0,
-   "p_home": 0.6077,
+   "p_home": 0.6111,
    "pick": "TB",
-   "pick_prob": 0.6077,
+   "pick_prob": 0.6111,
    "yard": 39,
    "notes": []
   }
  ],
  "record": {
   "season": 2026,
-  "w": 60,
-  "l": 20,
+  "w": 62,
+  "l": 21,
   "weeks": [
    {
     "week": 6,
@@ -549,8 +556,8 @@
    },
    {
     "week": 12,
-    "w": 9,
-    "l": 2
+    "w": 11,
+    "l": 3
    }
   ]
  },
