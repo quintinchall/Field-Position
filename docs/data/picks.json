@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 13,
- "generated_at": "2026-12-03T15:42+00:00",
+ "generated_at": "2026-12-04T11:41+00:00",
  "alt_label": "Elo",
  "source": "nflverse schedule and lines, The Odds API live lines, Elo from nflverse results",
  "games": [
@@ -10,34 +10,35 @@
    "kickoff": "2026-12-03T20:15",
    "away": "KC",
    "home": "LA",
-   "away_record": "8-3",
-   "home_record": "7-4",
-   "spread_home": 1.0,
-   "ml_home": 100,
-   "ml_away": -118,
-   "status": "scheduled",
+   "away_record": "9-3",
+   "home_record": "7-5",
+   "spread_home": -1.5,
+   "ml_home": -118.0,
+   "ml_away": 100.0,
+   "status": "final",
    "neutral": false,
    "injuries": {
     "KC": [
      "Jalen Royals (WR) out"
     ]
    },
-   "alt_p_home": 0.619,
+   "alt_p_home": 0.5442,
    "open_spread_home": 2.5,
-   "p_home": 0.4802,
-   "pick": "KC",
+   "p_home": 0.5198,
+   "pick": "LA",
    "pick_prob": 0.5198,
    "yard": 48,
    "notes": [
     {
      "kind": "move",
-     "text": "Moved 1.5 pts toward LA since open (LA +2.5 to LA +1)."
+     "text": "Line flipped: opened LA +2.5, now LA -1.5. Money came in on LA."
     },
     {
      "kind": "flip",
      "text": "Coin flip. In a confidence pool this belongs in a low-point slot."
     }
-   ]
+   ],
+   "winner": "KC"
   },
   {
    "id": "2026_13_CIN_CLE",
@@ -89,16 +90,16 @@
    "away_record": "6-5",
    "home_record": "3-8",
    "spread_home": 6.0,
-   "ml_home": 225,
-   "ml_away": -275,
+   "ml_home": 222,
+   "ml_away": -272,
    "status": "scheduled",
    "neutral": false,
    "injuries": {},
    "alt_p_home": 0.3544,
    "open_spread_home": 7.0,
-   "p_home": 0.2956,
+   "p_home": 0.2981,
    "pick": "GB",
-   "pick_prob": 0.7044,
+   "pick_prob": 0.7019,
    "yard": 30,
    "notes": [
     {
@@ -135,18 +136,18 @@
    "home": "TB",
    "away_record": "1-10",
    "home_record": "3-8",
-   "spread_home": -6.5,
-   "ml_home": -309,
-   "ml_away": 250,
+   "spread_home": -6.0,
+   "ml_home": -290,
+   "ml_away": 237,
    "status": "scheduled",
    "neutral": false,
    "injuries": {},
    "alt_p_home": 0.6741,
    "open_spread_home": -6.5,
-   "p_home": 0.7256,
+   "p_home": 0.7148,
    "pick": "TB",
-   "pick_prob": 0.7256,
-   "yard": 27,
+   "pick_prob": 0.7148,
+   "yard": 29,
    "notes": []
   },
   {
@@ -157,17 +158,17 @@
    "away_record": "10-1",
    "home_record": "7-3-1",
    "spread_home": 6.5,
-   "ml_home": 235,
-   "ml_away": -285,
+   "ml_home": 245,
+   "ml_away": -300,
    "status": "scheduled",
    "neutral": false,
    "injuries": {},
    "alt_p_home": 0.3089,
    "open_spread_home": 6.0,
-   "p_home": 0.2874,
+   "p_home": 0.2787,
    "pick": "SF",
-   "pick_prob": 0.7126,
-   "yard": 29,
+   "pick_prob": 0.7213,
+   "yard": 28,
    "notes": []
   },
   {
@@ -179,15 +180,15 @@
    "home_record": "1-10",
    "spread_home": 3.5,
    "ml_home": 176,
-   "ml_away": -215,
+   "ml_away": -210,
    "status": "scheduled",
    "neutral": false,
    "injuries": {},
    "alt_p_home": 0.2897,
    "open_spread_home": 5.5,
-   "p_home": 0.3468,
+   "p_home": 0.3485,
    "pick": "WAS",
-   "pick_prob": 0.6532,
+   "pick_prob": 0.6515,
    "yard": 35,
    "notes": [
     {
@@ -230,17 +231,17 @@
    "away_record": "4-7",
    "home_record": "3-9",
    "spread_home": 4.5,
-   "ml_home": 185,
-   "ml_away": -230,
+   "ml_home": 184,
+   "ml_away": -220,
    "status": "scheduled",
    "neutral": false,
    "injuries": {},
    "alt_p_home": 0.4339,
    "open_spread_home": 4.5,
-   "p_home": 0.3349,
+   "p_home": 0.3387,
    "pick": "PHI",
-   "pick_prob": 0.6651,
-   "yard": 33,
+   "pick_prob": 0.6613,
+   "yard": 34,
    "notes": []
   },
   {
@@ -250,19 +251,24 @@
    "home": "NE",
    "away_record": "10-1",
    "home_record": "6-5",
-   "spread_home": 9.5,
-   "ml_home": 370,
-   "ml_away": -475,
+   "spread_home": 9.0,
+   "ml_home": 374,
+   "ml_away": -500,
    "status": "scheduled",
    "neutral": false,
    "injuries": {},
    "alt_p_home": 0.3268,
    "open_spread_home": 10.0,
-   "p_home": 0.2048,
+   "p_home": 0.202,
    "pick": "BUF",
-   "pick_prob": 0.7952,
+   "pick_prob": 0.798,
    "yard": 20,
-   "notes": []
+   "notes": [
+    {
+     "kind": "move",
+     "text": "Moved 1 pt toward NE since open (NE +10 to NE +9)."
+    }
+   ]
   },
   {
    "id": "2026_13_CAR_MIN",
@@ -272,17 +278,17 @@
    "away_record": "6-5",
    "home_record": "8-3",
    "spread_home": -7.0,
-   "ml_home": -330,
-   "ml_away": 270,
+   "ml_home": -325,
+   "ml_away": 260,
    "status": "scheduled",
    "neutral": false,
    "injuries": {},
    "alt_p_home": 0.7113,
    "open_spread_home": -6.5,
-   "p_home": 0.7396,
+   "p_home": 0.7335,
    "pick": "MIN",
-   "pick_prob": 0.7396,
-   "yard": 26,
+   "pick_prob": 0.7335,
+   "yard": 27,
    "notes": []
   },
   {
@@ -335,7 +341,7 @@
  ],
  "record": {
   "season": 2026,
-  "w": 62,
+  "w": 63,
   "l": 23,
   "weeks": [
    {
@@ -367,6 +373,11 @@
     "week": 12,
     "w": 11,
     "l": 5
+   },
+   {
+    "week": 13,
+    "w": 1,
+    "l": 0
    }
   ]
  },
