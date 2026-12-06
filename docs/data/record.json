@@ -713,7 +713,8 @@
     "home": "ATL",
     "pick": "DET",
     "prob": 0.7352,
-    "locked_at": "2026-12-05T21:11+00:00"
+    "locked_at": "2026-12-05T21:11+00:00",
+    "winner": "DET"
    },
    "2026_13_GB_NO": {
     "away": "GB",
@@ -727,28 +728,32 @@
     "home": "CHI",
     "pick": "CHI",
     "prob": 0.5996,
-    "locked_at": "2026-12-05T21:11+00:00"
+    "locked_at": "2026-12-05T21:11+00:00",
+    "winner": "CHI"
    },
    "2026_13_LAC_TB": {
     "away": "LAC",
     "home": "TB",
     "pick": "TB",
     "prob": 0.7073,
-    "locked_at": "2026-12-05T21:11+00:00"
+    "locked_at": "2026-12-05T21:11+00:00",
+    "winner": "TB"
    },
    "2026_13_SF_NYG": {
     "away": "SF",
     "home": "NYG",
     "pick": "SF",
     "prob": 0.7451,
-    "locked_at": "2026-12-05T21:11+00:00"
+    "locked_at": "2026-12-05T21:11+00:00",
+    "winner": "SF"
    },
    "2026_13_WAS_TEN": {
     "away": "WAS",
     "home": "TEN",
     "pick": "WAS",
     "prob": 0.6465,
-    "locked_at": "2026-12-05T21:11+00:00"
+    "locked_at": "2026-12-05T21:11+00:00",
+    "winner": "TEN"
    },
    "2026_13_MIA_DEN": {
     "away": "MIA",
@@ -768,29 +773,29 @@
     "away": "BUF",
     "home": "NE",
     "pick": "BUF",
-    "prob": 0.7928,
-    "locked_at": "2026-12-05T21:11+00:00"
+    "prob": 0.7883,
+    "locked_at": "2026-12-06T21:24+00:00"
    },
    "2026_13_CAR_MIN": {
     "away": "CAR",
     "home": "MIN",
     "pick": "MIN",
-    "prob": 0.7335,
-    "locked_at": "2026-12-05T21:11+00:00"
+    "prob": 0.7241,
+    "locked_at": "2026-12-06T21:24+00:00"
    },
    "2026_13_HOU_PIT": {
     "away": "HOU",
     "home": "PIT",
     "pick": "HOU",
-    "prob": 0.5436,
-    "locked_at": "2026-12-05T21:11+00:00"
+    "prob": 0.5447,
+    "locked_at": "2026-12-06T21:24+00:00"
    },
    "2026_13_DAL_SEA": {
     "away": "DAL",
     "home": "SEA",
     "pick": "SEA",
     "prob": 0.7352,
-    "locked_at": "2026-12-05T21:11+00:00"
+    "locked_at": "2026-12-06T21:24+00:00"
    }
   }
  }

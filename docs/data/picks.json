@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 13,
- "generated_at": "2026-12-05T21:11+00:00",
+ "generated_at": "2026-12-06T21:24+00:00",
  "alt_label": "Elo",
  "source": "nflverse schedule and lines, The Odds API live lines, Elo from nflverse results",
  "games": [
@@ -47,9 +47,9 @@
    "home": "CLE",
    "away_record": "8-3",
    "home_record": "6-5",
-   "spread_home": 7.0,
-   "ml_home": 280,
-   "ml_away": -355,
+   "spread_home": -16.5,
+   "ml_home": 280.0,
+   "ml_away": -349.0,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -60,26 +60,32 @@
    },
    "alt_p_home": 0.3251,
    "open_spread_home": 7.0,
-   "p_home": 0.2522,
+   "p_home": 0.2529,
    "pick": "CIN",
-   "pick_prob": 0.7478,
+   "pick_prob": 0.7471,
    "yard": 25,
-   "notes": []
+   "notes": [
+    {
+     "kind": "move",
+     "text": "Line flipped: opened CLE +7, now CLE -16.5. Money came in on CLE."
+    }
+   ]
   },
   {
    "id": "2026_13_DET_ATL",
    "kickoff": "2026-12-06T13:00",
    "away": "DET",
    "home": "ATL",
-   "away_record": "8-3",
-   "home_record": "3-8",
-   "spread_home": 6.5,
-   "ml_home": 263,
-   "ml_away": -325,
-   "status": "scheduled",
+   "away_record": "9-3",
+   "home_record": "3-9",
+   "spread_home": 8.5,
+   "ml_home": 258.0,
+   "ml_away": -318.0,
+   "status": "final",
    "neutral": false,
    "injuries": {
     "DET": [
+     "Isiah Pacheco (RB) out",
      "Ennis Rakestraw Jr. (CB) out"
     ],
     "ATL": [
@@ -87,18 +93,19 @@
      "Billy Bowman Jr. (CB) out"
     ]
    },
-   "alt_p_home": 0.2753,
+   "alt_p_home": 0.2503,
    "open_spread_home": 5.5,
-   "p_home": 0.2648,
+   "p_home": 0.2686,
    "pick": "DET",
-   "pick_prob": 0.7352,
-   "yard": 26,
+   "pick_prob": 0.7314,
+   "yard": 27,
    "notes": [
     {
      "kind": "move",
-     "text": "Moved 1 pt toward DET since open (ATL +5.5 to ATL +6.5)."
+     "text": "Moved 3 pts toward DET since open (ATL +5.5 to ATL +8.5)."
     }
-   ]
+   ],
+   "winner": "DET"
   },
   {
    "id": "2026_13_GB_NO",
@@ -107,9 +114,9 @@
    "home": "NO",
    "away_record": "6-5",
    "home_record": "3-8",
-   "spread_home": 6.0,
-   "ml_home": 225,
-   "ml_away": -280,
+   "spread_home": 6.5,
+   "ml_home": 244.0,
+   "ml_away": -300.0,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -119,28 +126,23 @@
    },
    "alt_p_home": 0.3544,
    "open_spread_home": 7.0,
-   "p_home": 0.2946,
+   "p_home": 0.2793,
    "pick": "GB",
-   "pick_prob": 0.7054,
-   "yard": 29,
-   "notes": [
-    {
-     "kind": "move",
-     "text": "Moved 1 pt toward NO since open (NO +7 to NO +6)."
-    }
-   ]
+   "pick_prob": 0.7207,
+   "yard": 28,
+   "notes": []
   },
   {
    "id": "2026_13_JAX_CHI",
    "kickoff": "2026-12-06T13:00",
    "away": "JAX",
    "home": "CHI",
-   "away_record": "8-3",
-   "home_record": "9-2",
-   "spread_home": -3.0,
-   "ml_home": -166,
-   "ml_away": 140,
-   "status": "scheduled",
+   "away_record": "8-4",
+   "home_record": "10-2",
+   "spread_home": -18.5,
+   "ml_home": -173.0,
+   "ml_away": 145.0,
+   "status": "final",
    "neutral": false,
    "injuries": {
     "JAX": [
@@ -152,25 +154,31 @@
      "Colston Loveland (TE) out"
     ]
    },
-   "alt_p_home": 0.582,
+   "alt_p_home": 0.6473,
    "open_spread_home": -3.5,
-   "p_home": 0.5996,
+   "p_home": 0.6082,
    "pick": "CHI",
-   "pick_prob": 0.5996,
-   "yard": 40,
-   "notes": []
+   "pick_prob": 0.6082,
+   "yard": 39,
+   "notes": [
+    {
+     "kind": "move",
+     "text": "Moved 15 pts toward CHI since open (CHI -3.5 to CHI -18.5)."
+    }
+   ],
+   "winner": "CHI"
   },
   {
    "id": "2026_13_LAC_TB",
    "kickoff": "2026-12-06T13:00",
    "away": "LAC",
    "home": "TB",
-   "away_record": "1-10",
-   "home_record": "3-8",
+   "away_record": "1-11",
+   "home_record": "4-8",
    "spread_home": -6.0,
-   "ml_home": -283,
-   "ml_away": 227,
-   "status": "scheduled",
+   "ml_home": -284.0,
+   "ml_away": 232.0,
+   "status": "final",
    "neutral": false,
    "injuries": {
     "LAC": [
@@ -182,25 +190,26 @@
      "Josh Hayes (CB) out"
     ]
    },
-   "alt_p_home": 0.6741,
+   "alt_p_home": 0.7074,
    "open_spread_home": -6.5,
-   "p_home": 0.7073,
+   "p_home": 0.7106,
    "pick": "TB",
-   "pick_prob": 0.7073,
+   "pick_prob": 0.7106,
    "yard": 29,
-   "notes": []
+   "notes": [],
+   "winner": "TB"
   },
   {
    "id": "2026_13_SF_NYG",
    "kickoff": "2026-12-06T13:00",
    "away": "SF",
    "home": "NYG",
-   "away_record": "10-1",
-   "home_record": "7-3-1",
+   "away_record": "11-1",
+   "home_record": "7-4-1",
    "spread_home": 7.0,
-   "ml_home": 277,
-   "ml_away": -345,
-   "status": "scheduled",
+   "ml_home": 284.0,
+   "ml_away": -354.0,
+   "status": "final",
    "neutral": false,
    "injuries": {
     "SF": [
@@ -211,30 +220,31 @@
      "Cam Skattebo (RB) out"
     ]
    },
-   "alt_p_home": 0.3089,
+   "alt_p_home": 0.2758,
    "open_spread_home": 6.0,
-   "p_home": 0.2549,
+   "p_home": 0.2504,
    "pick": "SF",
-   "pick_prob": 0.7451,
+   "pick_prob": 0.7496,
    "yard": 25,
    "notes": [
     {
      "kind": "move",
      "text": "Moved 1 pt toward SF since open (NYG +6 to NYG +7)."
     }
-   ]
+   ],
+   "winner": "SF"
   },
   {
    "id": "2026_13_WAS_TEN",
    "kickoff": "2026-12-06T13:00",
    "away": "WAS",
    "home": "TEN",
-   "away_record": "5-5-1",
-   "home_record": "1-10",
+   "away_record": "5-6-1",
+   "home_record": "2-10",
    "spread_home": 3.5,
-   "ml_home": 170,
-   "ml_away": -210,
-   "status": "scheduled",
+   "ml_home": 173.0,
+   "ml_away": -207.0,
+   "status": "final",
    "neutral": false,
    "injuries": {
     "WAS": [
@@ -246,18 +256,19 @@
      "Chimere Dike (WR) out"
     ]
    },
-   "alt_p_home": 0.2897,
+   "alt_p_home": 0.3703,
    "open_spread_home": 5.5,
-   "p_home": 0.3535,
+   "p_home": 0.352,
    "pick": "WAS",
-   "pick_prob": 0.6465,
+   "pick_prob": 0.648,
    "yard": 35,
    "notes": [
     {
      "kind": "move",
      "text": "Moved 2 pts toward TEN since open (TEN +5.5 to TEN +3.5)."
     }
-   ]
+   ],
+   "winner": "TEN"
   },
   {
    "id": "2026_13_MIA_DEN",
@@ -266,9 +277,9 @@
    "home": "DEN",
    "away_record": "1-10",
    "home_record": "8-3",
-   "spread_home": -17.0,
-   "ml_home": -2000,
-   "ml_away": 1041,
+   "spread_home": -13.5,
+   "ml_home": -1420,
+   "ml_away": 800,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -281,14 +292,14 @@
    },
    "alt_p_home": 0.8716,
    "open_spread_home": -15.0,
-   "p_home": 0.9157,
+   "p_home": 0.8937,
    "pick": "DEN",
-   "pick_prob": 0.9157,
-   "yard": 8,
+   "pick_prob": 0.8937,
+   "yard": 11,
    "notes": [
     {
      "kind": "move",
-     "text": "Moved 2 pts toward DEN since open (DEN -15 to DEN -17)."
+     "text": "Moved 1.5 pts toward MIA since open (DEN -15 to DEN -13.5)."
     }
    ]
   },
@@ -299,9 +310,9 @@
    "home": "ARI",
    "away_record": "4-7",
    "home_record": "3-9",
-   "spread_home": 4.0,
-   "ml_home": 170,
-   "ml_away": -210,
+   "spread_home": -1.0,
+   "ml_home": -125,
+   "ml_away": -105,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -318,11 +329,20 @@
    },
    "alt_p_home": 0.4339,
    "open_spread_home": 4.5,
-   "p_home": 0.3535,
-   "pick": "PHI",
-   "pick_prob": 0.6465,
-   "yard": 35,
-   "notes": []
+   "p_home": 0.5203,
+   "pick": "ARI",
+   "pick_prob": 0.5203,
+   "yard": 48,
+   "notes": [
+    {
+     "kind": "move",
+     "text": "Line flipped: opened ARI +4.5, now ARI -1. Money came in on ARI."
+    },
+    {
+     "kind": "flip",
+     "text": "Coin flip. In a confidence pool this belongs in a low-point slot."
+    }
+   ]
   },
   {
    "id": "2026_13_BUF_NE",
@@ -331,9 +351,9 @@
    "home": "NE",
    "away_record": "10-1",
    "home_record": "6-5",
-   "spread_home": 9.0,
-   "ml_home": 364,
-   "ml_away": -470,
+   "spread_home": 8.5,
+   "ml_home": 355,
+   "ml_away": -450,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -344,14 +364,14 @@
    },
    "alt_p_home": 0.3268,
    "open_spread_home": 10.0,
-   "p_home": 0.2072,
+   "p_home": 0.2117,
    "pick": "BUF",
-   "pick_prob": 0.7928,
+   "pick_prob": 0.7883,
    "yard": 21,
    "notes": [
     {
      "kind": "move",
-     "text": "Moved 1 pt toward NE since open (NE +10 to NE +9)."
+     "text": "Moved 1.5 pts toward NE since open (NE +10 to NE +8.5)."
     }
    ]
   },
@@ -362,9 +382,9 @@
    "home": "MIN",
    "away_record": "6-5",
    "home_record": "8-3",
-   "spread_home": -7.0,
-   "ml_home": -325,
-   "ml_away": 260,
+   "spread_home": -6.5,
+   "ml_home": -300,
+   "ml_away": 250,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -374,10 +394,10 @@
    },
    "alt_p_home": 0.7113,
    "open_spread_home": -6.5,
-   "p_home": 0.7335,
+   "p_home": 0.7241,
    "pick": "MIN",
-   "pick_prob": 0.7335,
-   "yard": 27,
+   "pick_prob": 0.7241,
+   "yard": 28,
    "notes": []
   },
   {
@@ -388,7 +408,7 @@
    "away_record": "5-6",
    "home_record": "7-4",
    "spread_home": 2.0,
-   "ml_home": 110,
+   "ml_home": 111,
    "ml_away": -131,
    "status": "scheduled",
    "neutral": false,
@@ -404,9 +424,9 @@
    },
    "alt_p_home": 0.6025,
    "open_spread_home": 3.0,
-   "p_home": 0.4564,
+   "p_home": 0.4553,
    "pick": "HOU",
-   "pick_prob": 0.5436,
+   "pick_prob": 0.5447,
    "yard": 46,
    "notes": [
     {
@@ -431,7 +451,16 @@
    "ml_away": 263,
    "status": "scheduled",
    "neutral": false,
-   "injuries": {},
+   "injuries": {
+    "DAL": [
+     "KaVontae Turpin (WR) out",
+     "Jonathan Mingo (WR) out",
+     "Jake Ferguson (TE) out"
+    ],
+    "SEA": [
+     "Jadarian Price (RB) out"
+    ]
+   },
    "alt_p_home": 0.7567,
    "open_spread_home": -6.5,
    "p_home": 0.7352,
@@ -443,8 +472,8 @@
  ],
  "record": {
   "season": 2026,
-  "w": 63,
-  "l": 23,
+  "w": 67,
+  "l": 24,
   "weeks": [
    {
     "week": 6,
@@ -478,8 +507,8 @@
    },
    {
     "week": 13,
-    "w": 1,
-    "l": 0
+    "w": 5,
+    "l": 1
    }
   ]
  },
