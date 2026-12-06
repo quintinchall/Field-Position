@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 13,
- "generated_at": "2026-12-06T22:55+00:00",
+ "generated_at": "2026-12-06T23:17+00:00",
  "alt_label": "Elo",
  "source": "nflverse schedule and lines, The Odds API live lines, Elo from nflverse results",
  "games": [
@@ -269,7 +269,7 @@
    "home": "DEN",
    "away_record": "1-10",
    "home_record": "8-3",
-   "spread_home": -29.5,
+   "spread_home": -36.5,
    "ml_home": -1940.0,
    "ml_away": 1020.0,
    "status": "scheduled",
@@ -291,7 +291,7 @@
    "notes": [
     {
      "kind": "move",
-     "text": "Moved 14.5 pts toward DEN since open (DEN -15 to DEN -29.5)."
+     "text": "Moved 21.5 pts toward DEN since open (DEN -15 to DEN -36.5)."
     }
    ]
   },
@@ -302,9 +302,9 @@
    "home": "ARI",
    "away_record": "4-7",
    "home_record": "3-9",
-   "spread_home": 9.5,
-   "ml_home": 600,
-   "ml_away": -900,
+   "spread_home": 8.5,
+   "ml_home": 870,
+   "ml_away": -1600,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -321,14 +321,14 @@
    },
    "alt_p_home": 0.4339,
    "open_spread_home": 4.5,
-   "p_home": 0.137,
+   "p_home": 0.0987,
    "pick": "PHI",
-   "pick_prob": 0.863,
-   "yard": 14,
+   "pick_prob": 0.9013,
+   "yard": 10,
    "notes": [
     {
      "kind": "move",
-     "text": "Moved 5 pts toward PHI since open (ARI +4.5 to ARI +9.5)."
+     "text": "Moved 4 pts toward PHI since open (ARI +4.5 to ARI +8.5)."
     }
    ]
   },
@@ -339,9 +339,9 @@
    "home": "NE",
    "away_record": "10-1",
    "home_record": "6-5",
-   "spread_home": -2.5,
-   "ml_home": -175,
-   "ml_away": 137,
+   "spread_home": -3.5,
+   "ml_home": -235,
+   "ml_away": 180,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -352,14 +352,14 @@
    },
    "alt_p_home": 0.3268,
    "open_spread_home": 10.0,
-   "p_home": 0.6013,
+   "p_home": 0.6626,
    "pick": "NE",
-   "pick_prob": 0.6013,
-   "yard": 40,
+   "pick_prob": 0.6626,
+   "yard": 34,
    "notes": [
     {
      "kind": "move",
-     "text": "Line flipped: opened NE +10, now NE -2.5. Money came in on NE."
+     "text": "Line flipped: opened NE +10, now NE -3.5. Money came in on NE."
     }
    ]
   },
@@ -370,9 +370,9 @@
    "home": "MIN",
    "away_record": "6-5",
    "home_record": "8-3",
-   "spread_home": -21.0,
-   "ml_home": -50000,
-   "ml_away": 3000,
+   "spread_home": -20.5,
+   "ml_home": -5000,
+   "ml_away": 2000,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -382,14 +382,14 @@
    },
    "alt_p_home": 0.7113,
    "open_spread_home": -6.5,
-   "p_home": 0.9687,
+   "p_home": 0.9537,
    "pick": "MIN",
-   "pick_prob": 0.9687,
-   "yard": 3,
+   "pick_prob": 0.9537,
+   "yard": 5,
    "notes": [
     {
      "kind": "move",
-     "text": "Moved 14.5 pts toward MIN since open (MIN -6.5 to MIN -21)."
+     "text": "Moved 14 pts toward MIN since open (MIN -6.5 to MIN -20.5)."
     }
    ]
   },
