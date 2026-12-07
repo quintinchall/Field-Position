@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 13,
- "generated_at": "2026-12-07T04:41+00:00",
+ "generated_at": "2026-12-07T07:19+00:00",
  "alt_label": "Elo",
  "source": "nflverse schedule and lines, The Odds API live lines, Elo from nflverse results",
  "games": [
@@ -436,8 +436,8 @@
    "away_record": "5-7",
    "home_record": "6-5",
    "spread_home": -6.5,
-   "ml_home": -315,
-   "ml_away": 256,
+   "ml_home": -295,
+   "ml_away": 240,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -452,10 +452,10 @@
    },
    "alt_p_home": 0.7567,
    "open_spread_home": -6.5,
-   "p_home": 0.7299,
+   "p_home": 0.7175,
    "pick": "SEA",
-   "pick_prob": 0.7299,
-   "yard": 27,
+   "pick_prob": 0.7175,
+   "yard": 28,
    "notes": []
   }
  ],
