@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 13,
- "generated_at": "2026-12-07T01:28+00:00",
+ "generated_at": "2026-12-07T01:50+00:00",
  "alt_label": "Elo",
  "source": "nflverse schedule and lines, The Odds API live lines, Elo from nflverse results",
  "games": [
@@ -399,9 +399,9 @@
    "home": "PIT",
    "away_record": "5-6",
    "home_record": "7-4",
-   "spread_home": 2.5,
-   "ml_home": 112,
-   "ml_away": -143,
+   "spread_home": 2.0,
+   "ml_home": 100,
+   "ml_away": -129,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -416,11 +416,15 @@
    },
    "alt_p_home": 0.6025,
    "open_spread_home": 3.0,
-   "p_home": 0.4449,
+   "p_home": 0.4702,
    "pick": "HOU",
-   "pick_prob": 0.5551,
-   "yard": 44,
+   "pick_prob": 0.5298,
+   "yard": 47,
    "notes": [
+    {
+     "kind": "move",
+     "text": "Moved 1 pt toward PIT since open (PIT +3 to PIT +2)."
+    },
     {
      "kind": "flip",
      "text": "Coin flip. In a confidence pool this belongs in a low-point slot."
