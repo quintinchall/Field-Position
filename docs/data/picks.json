@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 13,
- "generated_at": "2026-12-07T01:50+00:00",
+ "generated_at": "2026-12-07T04:41+00:00",
  "alt_label": "Elo",
  "source": "nflverse schedule and lines, The Odds API live lines, Elo from nflverse results",
  "games": [
@@ -397,12 +397,12 @@
    "kickoff": "2026-12-06T20:20",
    "away": "HOU",
    "home": "PIT",
-   "away_record": "5-6",
-   "home_record": "7-4",
-   "spread_home": 2.0,
-   "ml_home": 100,
-   "ml_away": -129,
-   "status": "scheduled",
+   "away_record": "5-7",
+   "home_record": "8-4",
+   "spread_home": 2.5,
+   "ml_home": 110.0,
+   "ml_away": -130.0,
+   "status": "final",
    "neutral": false,
    "injuries": {
     "HOU": [
@@ -414,22 +414,19 @@
      "Brandin Echols (CB) out"
     ]
    },
-   "alt_p_home": 0.6025,
+   "alt_p_home": 0.6315,
    "open_spread_home": 3.0,
-   "p_home": 0.4702,
+   "p_home": 0.4573,
    "pick": "HOU",
-   "pick_prob": 0.5298,
-   "yard": 47,
+   "pick_prob": 0.5427,
+   "yard": 46,
    "notes": [
-    {
-     "kind": "move",
-     "text": "Moved 1 pt toward PIT since open (PIT +3 to PIT +2)."
-    },
     {
      "kind": "flip",
      "text": "Coin flip. In a confidence pool this belongs in a low-point slot."
     }
-   ]
+   ],
+   "winner": "PIT"
   },
   {
    "id": "2026_13_DAL_SEA",
@@ -438,9 +435,9 @@
    "home": "SEA",
    "away_record": "5-7",
    "home_record": "6-5",
-   "spread_home": -7.0,
-   "ml_home": -325,
-   "ml_away": 263,
+   "spread_home": -6.5,
+   "ml_home": -315,
+   "ml_away": 256,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -455,17 +452,17 @@
    },
    "alt_p_home": 0.7567,
    "open_spread_home": -6.5,
-   "p_home": 0.7352,
+   "p_home": 0.7299,
    "pick": "SEA",
-   "pick_prob": 0.7352,
-   "yard": 26,
+   "pick_prob": 0.7299,
+   "yard": 27,
    "notes": []
   }
  ],
  "record": {
   "season": 2026,
   "w": 70,
-  "l": 27,
+  "l": 28,
   "weeks": [
    {
     "week": 6,
@@ -500,7 +497,7 @@
    {
     "week": 13,
     "w": 8,
-    "l": 4
+    "l": 5
    }
   ]
  },
