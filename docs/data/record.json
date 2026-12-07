@@ -762,28 +762,32 @@
     "home": "DEN",
     "pick": "DEN",
     "prob": 0.9157,
-    "locked_at": "2026-12-05T21:11+00:00"
+    "locked_at": "2026-12-05T21:11+00:00",
+    "winner": "DEN"
    },
    "2026_13_PHI_ARI": {
     "away": "PHI",
     "home": "ARI",
     "pick": "PHI",
     "prob": 0.6465,
-    "locked_at": "2026-12-05T21:11+00:00"
+    "locked_at": "2026-12-05T21:11+00:00",
+    "winner": "ARI"
    },
    "2026_13_BUF_NE": {
     "away": "BUF",
     "home": "NE",
     "pick": "BUF",
     "prob": 0.7883,
-    "locked_at": "2026-12-06T21:24+00:00"
+    "locked_at": "2026-12-06T21:24+00:00",
+    "winner": "NE"
    },
    "2026_13_CAR_MIN": {
     "away": "CAR",
     "home": "MIN",
     "pick": "MIN",
     "prob": 0.7241,
-    "locked_at": "2026-12-06T21:24+00:00"
+    "locked_at": "2026-12-06T21:24+00:00",
+    "winner": "MIN"
    },
    "2026_13_HOU_PIT": {
     "away": "HOU",
@@ -797,7 +801,7 @@
     "home": "SEA",
     "pick": "SEA",
     "prob": 0.7352,
-    "locked_at": "2026-12-06T23:17+00:00"
+    "locked_at": "2026-12-07T01:28+00:00"
    }
   }
  }
