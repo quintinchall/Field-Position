@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 14,
- "generated_at": "2026-12-08T08:38+00:00",
+ "generated_at": "2026-12-08T10:29+00:00",
  "alt_label": "Elo",
  "source": "nflverse schedule and lines, The Odds API live lines, Elo from nflverse results",
  "games": [
@@ -248,7 +248,7 @@
    "home": "SF",
    "away_record": "7-5",
    "home_record": "11-1",
-   "spread_home": -6.0,
+   "spread_home": -6.5,
    "ml_home": -270,
    "ml_away": 220,
    "status": "scheduled",
