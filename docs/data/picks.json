@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 14,
- "generated_at": "2026-12-08T23:57+00:00",
+ "generated_at": "2026-12-10T03:58+00:00",
  "alt_label": "Elo",
  "source": "nflverse schedule and lines, The Odds API live lines, Elo from nflverse results",
  "games": [
@@ -12,19 +12,24 @@
    "home": "NE",
    "away_record": "9-3",
    "home_record": "7-5",
-   "spread_home": 5.0,
-   "ml_home": 192,
-   "ml_away": -230,
+   "spread_home": 4.5,
+   "ml_home": 195,
+   "ml_away": -235,
    "status": "scheduled",
    "neutral": false,
    "injuries": {},
    "alt_p_home": 0.4727,
    "open_spread_home": 5.5,
-   "p_home": 0.3295,
+   "p_home": 0.3258,
    "pick": "MIN",
-   "pick_prob": 0.6705,
+   "pick_prob": 0.6742,
    "yard": 33,
-   "notes": []
+   "notes": [
+    {
+     "kind": "move",
+     "text": "Moved 1 pt toward NE since open (NE +5.5 to NE +4.5)."
+    }
+   ]
   },
   {
    "id": "2026_14_ATL_CLE",
@@ -33,19 +38,24 @@
    "home": "CLE",
    "away_record": "3-9",
    "home_record": "7-5",
-   "spread_home": -4.0,
-   "ml_home": -215,
-   "ml_away": 180,
+   "spread_home": -3.0,
+   "ml_home": -171,
+   "ml_away": 150,
    "status": "scheduled",
    "neutral": false,
    "injuries": {},
    "alt_p_home": 0.6716,
    "open_spread_home": -4.5,
-   "p_home": 0.6565,
+   "p_home": 0.612,
    "pick": "CLE",
-   "pick_prob": 0.6565,
-   "yard": 34,
-   "notes": []
+   "pick_prob": 0.612,
+   "yard": 39,
+   "notes": [
+    {
+     "kind": "move",
+     "text": "Moved 1.5 pts toward ATL since open (CLE -4.5 to CLE -3)."
+    }
+   ]
   },
   {
    "id": "2026_14_CHI_MIA",
@@ -54,19 +64,24 @@
    "home": "MIA",
    "away_record": "10-2",
    "home_record": "1-11",
-   "spread_home": 17.0,
-   "ml_home": 1075,
-   "ml_away": -2000,
+   "spread_home": 16.0,
+   "ml_home": 945,
+   "ml_away": -1700,
    "status": "scheduled",
    "neutral": false,
    "injuries": {},
    "alt_p_home": 0.1374,
    "open_spread_home": 17.0,
-   "p_home": 0.082,
+   "p_home": 0.092,
    "pick": "CHI",
-   "pick_prob": 0.918,
-   "yard": 8,
-   "notes": []
+   "pick_prob": 0.908,
+   "yard": 9,
+   "notes": [
+    {
+     "kind": "move",
+     "text": "Moved 1 pt toward MIA since open (MIA +17 to MIA +16)."
+    }
+   ]
   },
   {
    "id": "2026_14_DEN_NYJ",
@@ -76,17 +91,17 @@
    "away_record": "9-3",
    "home_record": "4-8",
    "spread_home": 2.5,
-   "ml_home": 124,
-   "ml_away": -145,
+   "ml_home": 130,
+   "ml_away": -157,
    "status": "scheduled",
    "neutral": false,
    "injuries": {},
    "alt_p_home": 0.2308,
    "open_spread_home": 3.0,
-   "p_home": 0.43,
+   "p_home": 0.4158,
    "pick": "DEN",
-   "pick_prob": 0.57,
-   "yard": 43,
+   "pick_prob": 0.5842,
+   "yard": 42,
    "notes": []
   },
   {
@@ -96,18 +111,18 @@
    "home": "WAS",
    "away_record": "5-7",
    "home_record": "5-6-1",
-   "spread_home": 2.5,
-   "ml_home": 125,
-   "ml_away": -150,
+   "spread_home": 3.0,
+   "ml_home": 138,
+   "ml_away": -165,
    "status": "scheduled",
    "neutral": false,
    "injuries": {},
    "alt_p_home": 0.4272,
    "open_spread_home": 2.5,
-   "p_home": 0.4255,
+   "p_home": 0.4029,
    "pick": "HOU",
-   "pick_prob": 0.5745,
-   "yard": 43,
+   "pick_prob": 0.5971,
+   "yard": 40,
    "notes": []
   },
   {
@@ -117,19 +132,24 @@
    "home": "PHI",
    "away_record": "3-9",
    "home_record": "4-8",
-   "spread_home": -3.0,
-   "ml_home": -150,
-   "ml_away": 126,
+   "spread_home": -2.5,
+   "ml_home": -140,
+   "ml_away": 117,
    "status": "scheduled",
    "neutral": false,
    "injuries": {},
    "alt_p_home": 0.6261,
    "open_spread_home": -3.0,
-   "p_home": 0.5756,
+   "p_home": 0.5587,
    "pick": "PHI",
-   "pick_prob": 0.5756,
-   "yard": 42,
-   "notes": []
+   "pick_prob": 0.5587,
+   "yard": 44,
+   "notes": [
+    {
+     "kind": "flip",
+     "text": "Coin flip. In a confidence pool this belongs in a low-point slot."
+    }
+   ]
   },
   {
    "id": "2026_14_KC_CIN",
@@ -140,15 +160,15 @@
    "home_record": "8-4",
    "spread_home": 2.5,
    "ml_home": 125,
-   "ml_away": -145,
+   "ml_away": -148,
    "status": "scheduled",
    "neutral": false,
    "injuries": {},
    "alt_p_home": 0.4887,
    "open_spread_home": 2.5,
-   "p_home": 0.4289,
+   "p_home": 0.4269,
    "pick": "KC",
-   "pick_prob": 0.5711,
+   "pick_prob": 0.5731,
    "yard": 43,
    "notes": []
   },
@@ -160,17 +180,17 @@
    "away_record": "3-9",
    "home_record": "6-6",
    "spread_home": -5.5,
-   "ml_home": -250,
-   "ml_away": 205,
+   "ml_home": -246,
+   "ml_away": 203,
    "status": "scheduled",
    "neutral": false,
    "injuries": {},
    "alt_p_home": 0.6977,
    "open_spread_home": -5.5,
-   "p_home": 0.6854,
+   "p_home": 0.683,
    "pick": "CAR",
-   "pick_prob": 0.6854,
-   "yard": 31,
+   "pick_prob": 0.683,
+   "yard": 32,
    "notes": []
   },
   {
@@ -180,18 +200,18 @@
    "home": "BAL",
    "away_record": "4-8",
    "home_record": "4-8",
-   "spread_home": -2.0,
-   "ml_home": -135,
-   "ml_away": 115,
+   "spread_home": -2.5,
+   "ml_home": -137,
+   "ml_away": 116,
    "status": "scheduled",
    "neutral": false,
    "injuries": {},
    "alt_p_home": 0.5268,
    "open_spread_home": -2.5,
-   "p_home": 0.5526,
+   "p_home": 0.5553,
    "pick": "BAL",
-   "pick_prob": 0.5526,
-   "yard": 45,
+   "pick_prob": 0.5553,
+   "yard": 44,
    "notes": [
     {
      "kind": "flip",
@@ -206,19 +226,24 @@
    "home": "DET",
    "away_record": "2-10",
    "home_record": "9-3",
-   "spread_home": -8.0,
-   "ml_home": -425,
-   "ml_away": 333,
+   "spread_home": -9.5,
+   "ml_home": -500,
+   "ml_away": 367,
    "status": "scheduled",
    "neutral": false,
    "injuries": {},
    "alt_p_home": 0.8859,
    "open_spread_home": -8.5,
-   "p_home": 0.778,
+   "p_home": 0.7956,
    "pick": "DET",
-   "pick_prob": 0.778,
-   "yard": 22,
-   "notes": []
+   "pick_prob": 0.7956,
+   "yard": 20,
+   "notes": [
+    {
+     "kind": "move",
+     "text": "Moved 1 pt toward DET since open (DET -8.5 to DET -9.5)."
+    }
+   ]
   },
   {
    "id": "2026_14_LAC_LV",
@@ -227,19 +252,24 @@
    "home": "LV",
    "away_record": "1-11",
    "home_record": "5-7",
-   "spread_home": -3.0,
-   "ml_home": -156,
-   "ml_away": 134,
+   "spread_home": -2.5,
+   "ml_home": -150,
+   "ml_away": 130,
    "status": "scheduled",
    "neutral": false,
    "injuries": {},
    "alt_p_home": 0.641,
    "open_spread_home": -3.5,
-   "p_home": 0.5878,
+   "p_home": 0.5798,
    "pick": "LV",
-   "pick_prob": 0.5878,
-   "yard": 41,
-   "notes": []
+   "pick_prob": 0.5798,
+   "yard": 42,
+   "notes": [
+    {
+     "kind": "move",
+     "text": "Moved 1 pt toward LAC since open (LV -3.5 to LV -2.5)."
+    }
+   ]
   },
   {
    "id": "2026_14_LA_SF",
@@ -248,7 +278,7 @@
    "home": "SF",
    "away_record": "7-5",
    "home_record": "11-1",
-   "spread_home": -6.5,
+   "spread_home": -6.0,
    "ml_home": -270,
    "ml_away": 220,
    "status": "scheduled",
@@ -269,19 +299,24 @@
    "home": "SEA",
    "away_record": "7-4-1",
    "home_record": "7-5",
-   "spread_home": -7.0,
-   "ml_home": -340,
-   "ml_away": 274,
+   "spread_home": -7.5,
+   "ml_home": -355,
+   "ml_away": 285,
    "status": "scheduled",
    "neutral": false,
    "injuries": {},
    "alt_p_home": 0.7378,
    "open_spread_home": -6.5,
-   "p_home": 0.7429,
+   "p_home": 0.7502,
    "pick": "SEA",
-   "pick_prob": 0.7429,
-   "yard": 26,
-   "notes": []
+   "pick_prob": 0.7502,
+   "yard": 25,
+   "notes": [
+    {
+     "kind": "move",
+     "text": "Moved 1 pt toward SEA since open (SEA -6.5 to SEA -7.5)."
+    }
+   ]
   },
   {
    "id": "2026_14_BUF_GB",
@@ -291,16 +326,16 @@
    "away_record": "10-2",
    "home_record": "7-5",
    "spread_home": 2.5,
-   "ml_home": 125,
+   "ml_home": 124,
    "ml_away": -145,
    "status": "scheduled",
    "neutral": false,
    "injuries": {},
    "alt_p_home": 0.3524,
    "open_spread_home": 2.5,
-   "p_home": 0.4289,
+   "p_home": 0.43,
    "pick": "BUF",
-   "pick_prob": 0.5711,
+   "pick_prob": 0.57,
    "yard": 43,
    "notes": []
   },
@@ -313,15 +348,15 @@
    "home_record": "8-4",
    "spread_home": -6.5,
    "ml_home": -300,
-   "ml_away": 240,
+   "ml_away": 244,
    "status": "scheduled",
    "neutral": false,
    "injuries": {},
    "alt_p_home": 0.5848,
    "open_spread_home": -6.5,
-   "p_home": 0.7183,
+   "p_home": 0.7207,
    "pick": "JAX",
-   "pick_prob": 0.7183,
+   "pick_prob": 0.7207,
    "yard": 28,
    "notes": []
   }
