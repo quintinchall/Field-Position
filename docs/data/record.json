@@ -916,14 +916,15 @@
     "home": "GB",
     "pick": "BUF",
     "prob": 0.5664,
-    "locked_at": "2026-12-13T05:06+00:00"
+    "locked_at": "2026-12-13T05:06+00:00",
+    "winner": "BUF"
    },
    "2026_14_PIT_JAX": {
     "away": "PIT",
     "home": "JAX",
     "pick": "JAX",
-    "prob": 0.7148,
-    "locked_at": "2026-12-14T04:29+00:00"
+    "prob": 0.708,
+    "locked_at": "2026-12-14T06:44+00:00"
    }
   }
  }

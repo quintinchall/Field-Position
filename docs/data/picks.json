@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 14,
- "generated_at": "2026-12-14T04:29+00:00",
+ "generated_at": "2026-12-14T06:44+00:00",
  "alt_label": "Elo",
  "source": "nflverse schedule and lines, The Odds API live lines, Elo from nflverse results",
  "games": [
@@ -411,30 +411,26 @@
    "kickoff": "2026-12-13T20:20",
    "away": "BUF",
    "home": "GB",
-   "away_record": "10-2",
-   "home_record": "7-5",
-   "spread_home": 3.5,
-   "ml_home": 180,
-   "ml_away": -235,
-   "status": "scheduled",
+   "away_record": "11-2",
+   "home_record": "7-6",
+   "spread_home": 2.5,
+   "ml_home": 128.0,
+   "ml_away": -151.0,
+   "status": "final",
    "neutral": false,
    "injuries": {
     "GB": [
      "Skyy Moore (WR) out"
     ]
    },
-   "alt_p_home": 0.3524,
+   "alt_p_home": 0.3283,
    "open_spread_home": 2.5,
-   "p_home": 0.3374,
+   "p_home": 0.4217,
    "pick": "BUF",
-   "pick_prob": 0.6626,
-   "yard": 34,
-   "notes": [
-    {
-     "kind": "move",
-     "text": "Moved 1 pt toward BUF since open (GB +2.5 to GB +3.5)."
-    }
-   ]
+   "pick_prob": 0.5783,
+   "yard": 42,
+   "notes": [],
+   "winner": "BUF"
   },
   {
    "id": "2026_14_PIT_JAX",
@@ -443,9 +439,9 @@
    "home": "JAX",
    "away_record": "8-4",
    "home_record": "8-4",
-   "spread_home": -6.5,
+   "spread_home": -6.0,
    "ml_home": -290,
-   "ml_away": 237,
+   "ml_away": 226,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -459,16 +455,16 @@
    },
    "alt_p_home": 0.5848,
    "open_spread_home": -6.5,
-   "p_home": 0.7148,
+   "p_home": 0.708,
    "pick": "JAX",
-   "pick_prob": 0.7148,
+   "pick_prob": 0.708,
    "yard": 29,
    "notes": []
   }
  ],
  "record": {
   "season": 2026,
-  "w": 79,
+  "w": 80,
   "l": 33,
   "weeks": [
    {
@@ -508,7 +504,7 @@
    },
    {
     "week": 14,
-    "w": 8,
+    "w": 9,
     "l": 5
    }
   ]
