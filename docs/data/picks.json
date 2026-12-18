@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 15,
- "generated_at": "2026-12-18T02:46+00:00",
+ "generated_at": "2026-12-18T04:45+00:00",
  "alt_label": "Elo",
  "source": "nflverse schedule and lines, The Odds API live lines, Elo from nflverse results",
  "games": [
@@ -10,12 +10,12 @@
    "kickoff": "2026-12-17T20:15",
    "away": "SF",
    "home": "LAC",
-   "away_record": "12-1",
-   "home_record": "2-11",
-   "spread_home": 18.5,
-   "ml_home": 1580,
-   "ml_away": -5000,
-   "status": "scheduled",
+   "away_record": "13-1",
+   "home_record": "2-12",
+   "spread_home": 9.5,
+   "ml_home": 397.0,
+   "ml_away": -522.0,
+   "status": "final",
    "neutral": false,
    "injuries": {
     "SF": [
@@ -25,18 +25,19 @@
      "Kimani Vidal (RB) out"
     ]
    },
-   "alt_p_home": 0.1618,
+   "alt_p_home": 0.1513,
    "open_spread_home": 11.0,
-   "p_home": 0.0572,
+   "p_home": 0.1934,
    "pick": "SF",
-   "pick_prob": 0.9428,
-   "yard": 6,
+   "pick_prob": 0.8066,
+   "yard": 19,
    "notes": [
     {
      "kind": "move",
-     "text": "Moved 7.5 pts toward SF since open (LAC +11 to LAC +18.5)."
+     "text": "Moved 1.5 pts toward LAC since open (LAC +11 to LAC +9.5)."
     }
-   ]
+   ],
+   "winner": "SF"
   },
   {
    "id": "2026_15_SEA_PHI",
@@ -110,16 +111,16 @@
    "home_record": "8-5",
    "spread_home": -2.5,
    "ml_home": -142,
-   "ml_away": 122,
+   "ml_away": 120,
    "status": "scheduled",
    "neutral": false,
    "injuries": {},
    "alt_p_home": 0.7328,
    "open_spread_home": -2.5,
-   "p_home": 0.5657,
+   "p_home": 0.5635,
    "pick": "PIT",
-   "pick_prob": 0.5657,
-   "yard": 43,
+   "pick_prob": 0.5635,
+   "yard": 44,
    "notes": []
   },
   {
@@ -375,7 +376,7 @@
  ],
  "record": {
   "season": 2026,
-  "w": 81,
+  "w": 82,
   "l": 33,
   "weeks": [
    {
@@ -417,6 +418,11 @@
     "week": 14,
     "w": 10,
     "l": 5
+   },
+   {
+    "week": 15,
+    "w": 1,
+    "l": 0
    }
   ]
  },
