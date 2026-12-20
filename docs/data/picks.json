@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 15,
- "generated_at": "2026-12-20T17:52+00:00",
+ "generated_at": "2026-12-20T20:17+00:00",
  "alt_label": "Elo",
  "source": "nflverse schedule and lines, The Odds API live lines, Elo from nflverse results",
  "games": [
@@ -107,9 +107,9 @@
    "home": "WAS",
    "away_record": "3-10",
    "home_record": "6-6-1",
-   "spread_home": -5.5,
-   "ml_home": -267,
-   "ml_away": 220,
+   "spread_home": -1.5,
+   "ml_home": -124,
+   "ml_away": -105,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -123,11 +123,20 @@
    },
    "alt_p_home": 0.666,
    "open_spread_home": -5.5,
-   "p_home": 0.6995,
+   "p_home": 0.5194,
    "pick": "WAS",
-   "pick_prob": 0.6995,
-   "yard": 30,
-   "notes": []
+   "pick_prob": 0.5194,
+   "yard": 48,
+   "notes": [
+    {
+     "kind": "move",
+     "text": "Moved 4 pts toward ATL since open (WAS -5.5 to WAS -1.5)."
+    },
+    {
+     "kind": "flip",
+     "text": "Coin flip. In a confidence pool this belongs in a low-point slot."
+    }
+   ]
   },
   {
    "id": "2026_15_BAL_PIT",
@@ -136,9 +145,9 @@
    "home": "PIT",
    "away_record": "4-9",
    "home_record": "8-5",
-   "spread_home": -2.5,
-   "ml_home": -145,
-   "ml_away": 124,
+   "spread_home": -3.5,
+   "ml_home": -325,
+   "ml_away": 235,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -154,11 +163,16 @@
    },
    "alt_p_home": 0.7328,
    "open_spread_home": -2.5,
-   "p_home": 0.57,
+   "p_home": 0.7192,
    "pick": "PIT",
-   "pick_prob": 0.57,
-   "yard": 43,
-   "notes": []
+   "pick_prob": 0.7192,
+   "yard": 28,
+   "notes": [
+    {
+     "kind": "move",
+     "text": "Moved 1 pt toward PIT since open (PIT -2.5 to PIT -3.5)."
+    }
+   ]
   },
   {
    "id": "2026_15_CIN_CAR",
@@ -167,9 +181,9 @@
    "home": "CAR",
    "away_record": "9-4",
    "home_record": "7-6",
-   "spread_home": 4.0,
-   "ml_home": 178,
-   "ml_away": -213,
+   "spread_home": -16.5,
+   "ml_home": -3500,
+   "ml_away": 1060,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -180,11 +194,16 @@
    },
    "alt_p_home": 0.416,
    "open_spread_home": 3.5,
-   "p_home": 0.3458,
-   "pick": "CIN",
-   "pick_prob": 0.6542,
-   "yard": 35,
-   "notes": []
+   "p_home": 0.9186,
+   "pick": "CAR",
+   "pick_prob": 0.9186,
+   "yard": 8,
+   "notes": [
+    {
+     "kind": "move",
+     "text": "Line flipped: opened CAR +3.5, now CAR -16.5. Money came in on CAR."
+    }
+   ]
   },
   {
    "id": "2026_15_CLE_NYG",
@@ -194,8 +213,8 @@
    "away_record": "8-5",
    "home_record": "7-5-1",
    "spread_home": -2.5,
-   "ml_home": -140,
-   "ml_away": 120,
+   "ml_home": -200,
+   "ml_away": 150,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -208,10 +227,10 @@
    },
    "alt_p_home": 0.5205,
    "open_spread_home": -3.0,
-   "p_home": 0.562,
+   "p_home": 0.625,
    "pick": "NYG",
-   "pick_prob": 0.562,
-   "yard": 44,
+   "pick_prob": 0.625,
+   "yard": 38,
    "notes": []
   },
   {
@@ -221,9 +240,9 @@
    "home": "TEN",
    "away_record": "4-9",
    "home_record": "2-11",
-   "spread_home": -1.5,
-   "ml_home": -130,
-   "ml_away": 110,
+   "spread_home": -11.5,
+   "ml_home": -1720,
+   "ml_away": 810,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -238,18 +257,14 @@
    },
    "alt_p_home": 0.4109,
    "open_spread_home": 0.0,
-   "p_home": 0.5427,
+   "p_home": 0.8958,
    "pick": "TEN",
-   "pick_prob": 0.5427,
-   "yard": 46,
+   "pick_prob": 0.8958,
+   "yard": 10,
    "notes": [
     {
      "kind": "move",
-     "text": "Moved 1.5 pts toward TEN since open (TEN pick'em to TEN -1.5)."
-    },
-    {
-     "kind": "flip",
-     "text": "Coin flip. In a confidence pool this belongs in a low-point slot."
+     "text": "Moved 11.5 pts toward TEN since open (TEN pick'em to TEN -11.5)."
     }
    ]
   },
@@ -260,9 +275,9 @@
    "home": "HOU",
    "away_record": "9-4",
    "home_record": "5-8",
-   "spread_home": -4.0,
-   "ml_home": -210,
-   "ml_away": 176,
+   "spread_home": 7.5,
+   "ml_home": 440,
+   "ml_away": -667,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -275,11 +290,16 @@
    },
    "alt_p_home": 0.3963,
    "open_spread_home": -3.5,
-   "p_home": 0.6515,
-   "pick": "HOU",
-   "pick_prob": 0.6515,
-   "yard": 35,
-   "notes": []
+   "p_home": 0.1756,
+   "pick": "JAX",
+   "pick_prob": 0.8244,
+   "yard": 18,
+   "notes": [
+    {
+     "kind": "move",
+     "text": "Line flipped: opened HOU -3.5, now HOU +7.5. Money came in on JAX."
+    }
+   ]
   },
   {
    "id": "2026_15_MIA_GB",
@@ -288,9 +308,9 @@
    "home": "GB",
    "away_record": "1-12",
    "home_record": "7-6",
-   "spread_home": -13.5,
-   "ml_home": -1000,
-   "ml_away": 680,
+   "spread_home": -14.5,
+   "ml_home": -10000,
+   "ml_away": 1700,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -300,11 +320,16 @@
    },
    "alt_p_home": 0.8259,
    "open_spread_home": -13.5,
-   "p_home": 0.8764,
+   "p_home": 0.9469,
    "pick": "GB",
-   "pick_prob": 0.8764,
-   "yard": 12,
-   "notes": []
+   "pick_prob": 0.9469,
+   "yard": 5,
+   "notes": [
+    {
+     "kind": "move",
+     "text": "Moved 1 pt toward GB since open (GB -13.5 to GB -14.5)."
+    }
+   ]
   },
   {
    "id": "2026_15_NO_TB",
@@ -313,9 +338,9 @@
    "home": "TB",
    "away_record": "3-10",
    "home_record": "5-8",
-   "spread_home": -6.5,
-   "ml_home": -295,
-   "ml_away": 240,
+   "spread_home": -4.5,
+   "ml_home": -351,
+   "ml_away": 260,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -330,11 +355,16 @@
    },
    "alt_p_home": 0.7062,
    "open_spread_home": -6.5,
-   "p_home": 0.7175,
+   "p_home": 0.737,
    "pick": "TB",
-   "pick_prob": 0.7175,
-   "yard": 28,
-   "notes": []
+   "pick_prob": 0.737,
+   "yard": 26,
+   "notes": [
+    {
+     "kind": "move",
+     "text": "Moved 2 pts toward NO since open (TB -6.5 to TB -4.5)."
+    }
+   ]
   },
   {
    "id": "2026_15_NYJ_ARI",
@@ -344,8 +374,8 @@
    "away_record": "4-9",
    "home_record": "4-9",
    "spread_home": 4.5,
-   "ml_home": 180,
-   "ml_away": -219,
+   "ml_home": 177,
+   "ml_away": -220,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -355,9 +385,9 @@
    },
    "alt_p_home": 0.525,
    "open_spread_home": 3.5,
-   "p_home": 0.3422,
+   "p_home": 0.3443,
    "pick": "NYJ",
-   "pick_prob": 0.6578,
+   "pick_prob": 0.6557,
    "yard": 34,
    "notes": [
     {
@@ -373,9 +403,9 @@
    "home": "LA",
    "away_record": "5-8",
    "home_record": "7-6",
-   "spread_home": -3.5,
-   "ml_home": -205,
-   "ml_away": 173,
+   "spread_home": -4.0,
+   "ml_home": -201,
+   "ml_away": 175,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -385,9 +415,9 @@
    },
    "alt_p_home": 0.7442,
    "open_spread_home": -3.5,
-   "p_home": 0.6473,
+   "p_home": 0.6474,
    "pick": "LA",
-   "pick_prob": 0.6473,
+   "pick_prob": 0.6474,
    "yard": 35,
    "notes": []
   },
