@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 15,
- "generated_at": "2026-12-20T22:46+00:00",
+ "generated_at": "2026-12-20T23:28+00:00",
  "alt_label": "Elo",
  "source": "nflverse schedule and lines, The Odds API live lines, Elo from nflverse results",
  "games": [
@@ -356,9 +356,9 @@
    "home": "ARI",
    "away_record": "4-9",
    "home_record": "4-9",
-   "spread_home": 17.5,
-   "ml_home": 1500,
-   "ml_away": -3400,
+   "spread_home": 23.5,
+   "ml_home": 183.0,
+   "ml_away": -220.0,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -368,14 +368,14 @@
    },
    "alt_p_home": 0.525,
    "open_spread_home": 3.5,
-   "p_home": 0.0604,
+   "p_home": 0.3395,
    "pick": "NYJ",
-   "pick_prob": 0.9396,
-   "yard": 6,
+   "pick_prob": 0.6605,
+   "yard": 34,
    "notes": [
     {
      "kind": "move",
-     "text": "Moved 14 pts toward NYJ since open (ARI +3.5 to ARI +17.5)."
+     "text": "Moved 20 pts toward NYJ since open (ARI +3.5 to ARI +23.5)."
     }
    ]
   },
@@ -386,9 +386,9 @@
    "home": "LA",
    "away_record": "5-8",
    "home_record": "7-6",
-   "spread_home": 1.5,
-   "ml_home": 106,
-   "ml_away": -136,
+   "spread_home": -5.5,
+   "ml_home": -398,
+   "ml_away": 320,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -398,18 +398,14 @@
    },
    "alt_p_home": 0.7442,
    "open_spread_home": -3.5,
-   "p_home": 0.4572,
-   "pick": "DAL",
-   "pick_prob": 0.5428,
-   "yard": 46,
+   "p_home": 0.7705,
+   "pick": "LA",
+   "pick_prob": 0.7705,
+   "yard": 23,
    "notes": [
     {
      "kind": "move",
-     "text": "Line flipped: opened LA -3.5, now LA +1.5. Money came in on DAL."
-    },
-    {
-     "kind": "flip",
-     "text": "Coin flip. In a confidence pool this belongs in a low-point slot."
+     "text": "Moved 2 pts toward LA since open (LA -3.5 to LA -5.5)."
     }
    ]
   },
@@ -420,22 +416,22 @@
    "home": "LV",
    "away_record": "10-3",
    "home_record": "5-8",
-   "spread_home": 3.5,
-   "ml_home": 165,
-   "ml_away": -215,
+   "spread_home": 2.0,
+   "ml_home": 116,
+   "ml_away": -153,
    "status": "scheduled",
    "neutral": false,
    "injuries": {},
    "alt_p_home": 0.2156,
    "open_spread_home": 6.5,
-   "p_home": 0.356,
+   "p_home": 0.4336,
    "pick": "DEN",
-   "pick_prob": 0.644,
-   "yard": 36,
+   "pick_prob": 0.5664,
+   "yard": 43,
    "notes": [
     {
      "kind": "move",
-     "text": "Moved 3 pts toward LV since open (LV +6.5 to LV +3.5)."
+     "text": "Moved 4.5 pts toward LV since open (LV +6.5 to LV +2)."
     }
    ]
   },
