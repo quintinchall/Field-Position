@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 15,
- "generated_at": "2026-12-20T20:33+00:00",
+ "generated_at": "2026-12-20T22:46+00:00",
  "alt_label": "Elo",
  "source": "nflverse schedule and lines, The Odds API live lines, Elo from nflverse results",
  "games": [
@@ -105,12 +105,12 @@
    "kickoff": "2026-12-20T13:00",
    "away": "ATL",
    "home": "WAS",
-   "away_record": "3-10",
-   "home_record": "6-6-1",
-   "spread_home": -6.5,
-   "ml_home": -1200,
-   "ml_away": 630,
-   "status": "scheduled",
+   "away_record": "4-10",
+   "home_record": "6-7-1",
+   "spread_home": -5.5,
+   "ml_home": -290.0,
+   "ml_away": 237.0,
+   "status": "final",
    "neutral": false,
    "injuries": {
     "ATL": [
@@ -121,30 +121,26 @@
      "Charles Omenihu (DE) out"
     ]
    },
-   "alt_p_home": 0.666,
+   "alt_p_home": 0.6405,
    "open_spread_home": -5.5,
-   "p_home": 0.8708,
+   "p_home": 0.7148,
    "pick": "WAS",
-   "pick_prob": 0.8708,
-   "yard": 13,
-   "notes": [
-    {
-     "kind": "move",
-     "text": "Moved 1 pt toward WAS since open (WAS -5.5 to WAS -6.5)."
-    }
-   ]
+   "pick_prob": 0.7148,
+   "yard": 29,
+   "notes": [],
+   "winner": "ATL"
   },
   {
    "id": "2026_15_BAL_PIT",
    "kickoff": "2026-12-20T13:00",
    "away": "BAL",
    "home": "PIT",
-   "away_record": "4-9",
-   "home_record": "8-5",
+   "away_record": "4-9-1",
+   "home_record": "8-5-1",
    "spread_home": -2.5,
-   "ml_home": -139,
-   "ml_away": 112,
-   "status": "scheduled",
+   "ml_home": -142.0,
+   "ml_away": 120.0,
+   "status": "final",
    "neutral": false,
    "injuries": {
     "BAL": [
@@ -157,30 +153,26 @@
      "Donte Kent (CB) out"
     ]
    },
-   "alt_p_home": 0.7328,
+   "alt_p_home": 0.7221,
    "open_spread_home": -2.5,
-   "p_home": 0.5522,
+   "p_home": 0.5635,
    "pick": "PIT",
-   "pick_prob": 0.5522,
-   "yard": 45,
-   "notes": [
-    {
-     "kind": "flip",
-     "text": "Coin flip. In a confidence pool this belongs in a low-point slot."
-    }
-   ]
+   "pick_prob": 0.5635,
+   "yard": 44,
+   "notes": [],
+   "winner": "TIE"
   },
   {
    "id": "2026_15_CIN_CAR",
    "kickoff": "2026-12-20T13:00",
    "away": "CIN",
    "home": "CAR",
-   "away_record": "9-4",
-   "home_record": "7-6",
-   "spread_home": -23.5,
-   "ml_home": -50000,
-   "ml_away": 3500,
-   "status": "scheduled",
+   "away_record": "9-5",
+   "home_record": "8-6",
+   "spread_home": 3.5,
+   "ml_home": 164.0,
+   "ml_away": -196.0,
+   "status": "final",
    "neutral": false,
    "injuries": {
     "CAR": [
@@ -188,30 +180,26 @@
      "Darren Waller (TE) doubtful"
     ]
    },
-   "alt_p_home": 0.416,
+   "alt_p_home": 0.5277,
    "open_spread_home": 3.5,
-   "p_home": 0.9729,
-   "pick": "CAR",
-   "pick_prob": 0.9729,
-   "yard": 3,
-   "notes": [
-    {
-     "kind": "move",
-     "text": "Line flipped: opened CAR +3.5, now CAR -23.5. Money came in on CAR."
-    }
-   ]
+   "p_home": 0.3639,
+   "pick": "CIN",
+   "pick_prob": 0.6361,
+   "yard": 36,
+   "notes": [],
+   "winner": "CAR"
   },
   {
    "id": "2026_15_CLE_NYG",
    "kickoff": "2026-12-20T13:00",
    "away": "CLE",
    "home": "NYG",
-   "away_record": "8-5",
-   "home_record": "7-5-1",
-   "spread_home": -6.5,
-   "ml_home": -625,
-   "ml_away": 500,
-   "status": "scheduled",
+   "away_record": "8-6",
+   "home_record": "8-5-1",
+   "spread_home": -2.5,
+   "ml_home": -137.0,
+   "ml_away": 116.0,
+   "status": "final",
    "neutral": false,
    "injuries": {
     "CLE": [
@@ -221,30 +209,31 @@
      "Darnell Mooney (WR) out"
     ]
    },
-   "alt_p_home": 0.5205,
+   "alt_p_home": 0.5801,
    "open_spread_home": -3.0,
-   "p_home": 0.838,
+   "p_home": 0.5553,
    "pick": "NYG",
-   "pick_prob": 0.838,
-   "yard": 16,
+   "pick_prob": 0.5553,
+   "yard": 44,
    "notes": [
     {
-     "kind": "move",
-     "text": "Moved 3.5 pts toward NYG since open (NYG -3 to NYG -6.5)."
+     "kind": "flip",
+     "text": "Coin flip. In a confidence pool this belongs in a low-point slot."
     }
-   ]
+   ],
+   "winner": "NYG"
   },
   {
    "id": "2026_15_IND_TEN",
    "kickoff": "2026-12-20T13:00",
    "away": "IND",
    "home": "TEN",
-   "away_record": "4-9",
-   "home_record": "2-11",
-   "spread_home": -5.5,
-   "ml_home": -325,
-   "ml_away": 251,
-   "status": "scheduled",
+   "away_record": "4-10",
+   "home_record": "3-11",
+   "spread_home": -1.5,
+   "ml_home": -130.0,
+   "ml_away": 110.0,
+   "status": "final",
    "neutral": false,
    "injuries": {
     "IND": [
@@ -256,30 +245,35 @@
      "Truman Jones (DE) out"
     ]
    },
-   "alt_p_home": 0.4109,
+   "alt_p_home": 0.4778,
    "open_spread_home": 0.0,
-   "p_home": 0.7286,
+   "p_home": 0.5427,
    "pick": "TEN",
-   "pick_prob": 0.7286,
-   "yard": 27,
+   "pick_prob": 0.5427,
+   "yard": 46,
    "notes": [
     {
      "kind": "move",
-     "text": "Moved 5.5 pts toward TEN since open (TEN pick'em to TEN -5.5)."
+     "text": "Moved 1.5 pts toward TEN since open (TEN pick'em to TEN -1.5)."
+    },
+    {
+     "kind": "flip",
+     "text": "Coin flip. In a confidence pool this belongs in a low-point slot."
     }
-   ]
+   ],
+   "winner": "TEN"
   },
   {
    "id": "2026_15_JAX_HOU",
    "kickoff": "2026-12-20T13:00",
    "away": "JAX",
    "home": "HOU",
-   "away_record": "9-4",
-   "home_record": "5-8",
-   "spread_home": 3.5,
-   "ml_home": 200,
-   "ml_away": -240,
-   "status": "scheduled",
+   "away_record": "10-4",
+   "home_record": "5-9",
+   "spread_home": -3.5,
+   "ml_home": -203.0,
+   "ml_away": 170.0,
+   "status": "final",
    "neutral": false,
    "injuries": {
     "JAX": [
@@ -289,60 +283,52 @@
      "Marlin Klein (TE) out"
     ]
    },
-   "alt_p_home": 0.3963,
+   "alt_p_home": 0.356,
    "open_spread_home": -3.5,
-   "p_home": 0.3208,
-   "pick": "JAX",
-   "pick_prob": 0.6792,
-   "yard": 32,
-   "notes": [
-    {
-     "kind": "move",
-     "text": "Line flipped: opened HOU -3.5, now HOU +3.5. Money came in on JAX."
-    }
-   ]
+   "p_home": 0.644,
+   "pick": "HOU",
+   "pick_prob": 0.644,
+   "yard": 36,
+   "notes": [],
+   "winner": "JAX"
   },
   {
    "id": "2026_15_MIA_GB",
    "kickoff": "2026-12-20T13:00",
    "away": "MIA",
    "home": "GB",
-   "away_record": "1-12",
-   "home_record": "7-6",
-   "spread_home": -17.5,
-   "ml_home": -50000,
-   "ml_away": 3000,
-   "status": "scheduled",
+   "away_record": "1-13",
+   "home_record": "8-6",
+   "spread_home": -13.5,
+   "ml_home": -1020.0,
+   "ml_away": 670.0,
+   "status": "final",
    "neutral": false,
    "injuries": {
     "GB": [
      "Brandon Cisse (CB) out"
     ]
    },
-   "alt_p_home": 0.8259,
+   "alt_p_home": 0.8412,
    "open_spread_home": -13.5,
-   "p_home": 0.9687,
+   "p_home": 0.8752,
    "pick": "GB",
-   "pick_prob": 0.9687,
-   "yard": 3,
-   "notes": [
-    {
-     "kind": "move",
-     "text": "Moved 4 pts toward GB since open (GB -13.5 to GB -17.5)."
-    }
-   ]
+   "pick_prob": 0.8752,
+   "yard": 12,
+   "notes": [],
+   "winner": "GB"
   },
   {
    "id": "2026_15_NO_TB",
    "kickoff": "2026-12-20T13:00",
    "away": "NO",
    "home": "TB",
-   "away_record": "3-10",
-   "home_record": "5-8",
-   "spread_home": 2.5,
-   "ml_home": 159,
-   "ml_away": -205,
-   "status": "scheduled",
+   "away_record": "4-10",
+   "home_record": "5-9",
+   "spread_home": -6.5,
+   "ml_home": -303.0,
+   "ml_away": 246.0,
+   "status": "final",
    "neutral": false,
    "injuries": {
     "NO": [
@@ -354,18 +340,14 @@
      "Bucky Irving (RB) out"
     ]
    },
-   "alt_p_home": 0.7062,
+   "alt_p_home": 0.6056,
    "open_spread_home": -6.5,
-   "p_home": 0.3649,
-   "pick": "NO",
-   "pick_prob": 0.6351,
-   "yard": 36,
-   "notes": [
-    {
-     "kind": "move",
-     "text": "Line flipped: opened TB -6.5, now TB +2.5. Money came in on NO."
-    }
-   ]
+   "p_home": 0.7223,
+   "pick": "TB",
+   "pick_prob": 0.7223,
+   "yard": 28,
+   "notes": [],
+   "winner": "NO"
   },
   {
    "id": "2026_15_NYJ_ARI",
@@ -374,9 +356,9 @@
    "home": "ARI",
    "away_record": "4-9",
    "home_record": "4-9",
-   "spread_home": 4.5,
-   "ml_home": 177,
-   "ml_away": -220,
+   "spread_home": 17.5,
+   "ml_home": 1500,
+   "ml_away": -3400,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -386,14 +368,14 @@
    },
    "alt_p_home": 0.525,
    "open_spread_home": 3.5,
-   "p_home": 0.3443,
+   "p_home": 0.0604,
    "pick": "NYJ",
-   "pick_prob": 0.6557,
-   "yard": 34,
+   "pick_prob": 0.9396,
+   "yard": 6,
    "notes": [
     {
      "kind": "move",
-     "text": "Moved 1 pt toward NYJ since open (ARI +3.5 to ARI +4.5)."
+     "text": "Moved 14 pts toward NYJ since open (ARI +3.5 to ARI +17.5)."
     }
    ]
   },
@@ -404,9 +386,9 @@
    "home": "LA",
    "away_record": "5-8",
    "home_record": "7-6",
-   "spread_home": -4.0,
-   "ml_home": -201,
-   "ml_away": 175,
+   "spread_home": 1.5,
+   "ml_home": 106,
+   "ml_away": -136,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -416,11 +398,20 @@
    },
    "alt_p_home": 0.7442,
    "open_spread_home": -3.5,
-   "p_home": 0.6474,
-   "pick": "LA",
-   "pick_prob": 0.6474,
-   "yard": 35,
-   "notes": []
+   "p_home": 0.4572,
+   "pick": "DAL",
+   "pick_prob": 0.5428,
+   "yard": 46,
+   "notes": [
+    {
+     "kind": "move",
+     "text": "Line flipped: opened LA -3.5, now LA +1.5. Money came in on DAL."
+    },
+    {
+     "kind": "flip",
+     "text": "Coin flip. In a confidence pool this belongs in a low-point slot."
+    }
+   ]
   },
   {
    "id": "2026_15_DEN_LV",
@@ -429,19 +420,24 @@
    "home": "LV",
    "away_record": "10-3",
    "home_record": "5-8",
-   "spread_home": 6.5,
-   "ml_home": 245,
-   "ml_away": -300,
+   "spread_home": 3.5,
+   "ml_home": 165,
+   "ml_away": -215,
    "status": "scheduled",
    "neutral": false,
    "injuries": {},
    "alt_p_home": 0.2156,
    "open_spread_home": 6.5,
-   "p_home": 0.2787,
+   "p_home": 0.356,
    "pick": "DEN",
-   "pick_prob": 0.7213,
-   "yard": 28,
-   "notes": []
+   "pick_prob": 0.644,
+   "yard": 36,
+   "notes": [
+    {
+     "kind": "move",
+     "text": "Moved 3 pts toward LV since open (LV +6.5 to LV +3.5)."
+    }
+   ]
   },
   {
    "id": "2026_15_DET_MIN",
@@ -451,8 +447,8 @@
    "away_record": "10-3",
    "home_record": "10-3",
    "spread_home": -3.5,
-   "ml_home": -188,
-   "ml_away": 161,
+   "ml_home": -190,
+   "ml_away": 165,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -464,9 +460,9 @@
    },
    "alt_p_home": 0.5496,
    "open_spread_home": -3.5,
-   "p_home": 0.6301,
+   "p_home": 0.6345,
    "pick": "MIN",
-   "pick_prob": 0.6301,
+   "pick_prob": 0.6345,
    "yard": 37,
    "notes": []
   },
@@ -498,8 +494,8 @@
  ],
  "record": {
   "season": 2026,
-  "w": 84,
-  "l": 33,
+  "w": 87,
+  "l": 37,
   "weeks": [
    {
     "week": 6,
@@ -543,8 +539,8 @@
    },
    {
     "week": 15,
-    "w": 3,
-    "l": 0
+    "w": 6,
+    "l": 4
    }
   ]
  },
