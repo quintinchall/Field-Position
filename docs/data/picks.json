@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 15,
- "generated_at": "2026-12-21T02:43+00:00",
+ "generated_at": "2026-12-21T04:52+00:00",
  "alt_label": "Elo",
  "source": "nflverse schedule and lines, The Odds API live lines, Elo from nflverse results",
  "games": [
@@ -438,12 +438,12 @@
    "kickoff": "2026-12-20T20:20",
    "away": "DET",
    "home": "MIN",
-   "away_record": "10-3",
-   "home_record": "10-3",
-   "spread_home": -3.0,
-   "ml_home": -200,
-   "ml_away": 155,
-   "status": "scheduled",
+   "away_record": "11-3",
+   "home_record": "10-4",
+   "spread_home": -3.5,
+   "ml_home": -195.0,
+   "ml_away": 163.0,
+   "status": "final",
    "neutral": false,
    "injuries": {
     "DET": [
@@ -452,13 +452,14 @@
      "Isiah Pacheco (RB) out"
     ]
    },
-   "alt_p_home": 0.5496,
+   "alt_p_home": 0.5052,
    "open_spread_home": -3.5,
-   "p_home": 0.6296,
+   "p_home": 0.6348,
    "pick": "MIN",
-   "pick_prob": 0.6296,
+   "pick_prob": 0.6348,
    "yard": 37,
-   "notes": []
+   "notes": [],
+   "winner": "DET"
   },
   {
    "id": "2026_15_NE_KC",
@@ -469,7 +470,7 @@
    "home_record": "9-4",
    "spread_home": -10.5,
    "ml_home": -625,
-   "ml_away": 460,
+   "ml_away": 469,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -479,9 +480,9 @@
    },
    "alt_p_home": 0.6054,
    "open_spread_home": -10.5,
-   "p_home": 0.8284,
+   "p_home": 0.8307,
    "pick": "KC",
-   "pick_prob": 0.8284,
+   "pick_prob": 0.8307,
    "yard": 17,
    "notes": []
   }
@@ -489,7 +490,7 @@
  "record": {
   "season": 2026,
   "w": 90,
-  "l": 37,
+  "l": 38,
   "weeks": [
    {
     "week": 6,
@@ -534,7 +535,7 @@
    {
     "week": 15,
     "w": 9,
-    "l": 4
+    "l": 5
    }
   ]
  },
