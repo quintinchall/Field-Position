@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 15,
- "generated_at": "2026-12-20T23:28+00:00",
+ "generated_at": "2026-12-21T02:43+00:00",
  "alt_label": "Elo",
  "source": "nflverse schedule and lines, The Odds API live lines, Elo from nflverse results",
  "games": [
@@ -354,19 +354,19 @@
    "kickoff": "2026-12-20T16:05",
    "away": "NYJ",
    "home": "ARI",
-   "away_record": "4-9",
-   "home_record": "4-9",
-   "spread_home": 23.5,
+   "away_record": "5-9",
+   "home_record": "4-10",
+   "spread_home": 4.5,
    "ml_home": 183.0,
    "ml_away": -220.0,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "injuries": {
     "NYJ": [
      "Tyler Baron (DE) out"
     ]
    },
-   "alt_p_home": 0.525,
+   "alt_p_home": 0.4313,
    "open_spread_home": 3.5,
    "p_home": 0.3395,
    "pick": "NYJ",
@@ -375,65 +375,63 @@
    "notes": [
     {
      "kind": "move",
-     "text": "Moved 20 pts toward NYJ since open (ARI +3.5 to ARI +23.5)."
+     "text": "Moved 1 pt toward NYJ since open (ARI +3.5 to ARI +4.5)."
     }
-   ]
+   ],
+   "winner": "NYJ"
   },
   {
    "id": "2026_15_DAL_LA",
    "kickoff": "2026-12-20T16:25",
    "away": "DAL",
    "home": "LA",
-   "away_record": "5-8",
-   "home_record": "7-6",
-   "spread_home": -5.5,
-   "ml_home": -398,
-   "ml_away": 320,
-   "status": "scheduled",
+   "away_record": "5-9",
+   "home_record": "8-6",
+   "spread_home": -4.5,
+   "ml_home": -222.0,
+   "ml_away": 184.0,
+   "status": "final",
    "neutral": false,
    "injuries": {
     "LA": [
      "Josh Wallace (CB) out"
     ]
    },
-   "alt_p_home": 0.7442,
+   "alt_p_home": 0.7651,
    "open_spread_home": -3.5,
-   "p_home": 0.7705,
+   "p_home": 0.6619,
    "pick": "LA",
-   "pick_prob": 0.7705,
-   "yard": 23,
+   "pick_prob": 0.6619,
+   "yard": 34,
    "notes": [
     {
      "kind": "move",
-     "text": "Moved 2 pts toward LA since open (LA -3.5 to LA -5.5)."
+     "text": "Moved 1 pt toward LA since open (LA -3.5 to LA -4.5)."
     }
-   ]
+   ],
+   "winner": "LA"
   },
   {
    "id": "2026_15_DEN_LV",
    "kickoff": "2026-12-20T16:25",
    "away": "DEN",
    "home": "LV",
-   "away_record": "10-3",
-   "home_record": "5-8",
-   "spread_home": 2.0,
-   "ml_home": 116,
-   "ml_away": -153,
-   "status": "scheduled",
+   "away_record": "11-3",
+   "home_record": "5-9",
+   "spread_home": 6.5,
+   "ml_home": 230.0,
+   "ml_away": -281.0,
+   "status": "final",
    "neutral": false,
    "injuries": {},
-   "alt_p_home": 0.2156,
+   "alt_p_home": 0.2103,
    "open_spread_home": 6.5,
-   "p_home": 0.4336,
+   "p_home": 0.2912,
    "pick": "DEN",
-   "pick_prob": 0.5664,
-   "yard": 43,
-   "notes": [
-    {
-     "kind": "move",
-     "text": "Moved 4.5 pts toward LV since open (LV +6.5 to LV +2)."
-    }
-   ]
+   "pick_prob": 0.7088,
+   "yard": 29,
+   "notes": [],
+   "winner": "DEN"
   },
   {
    "id": "2026_15_DET_MIN",
@@ -442,9 +440,9 @@
    "home": "MIN",
    "away_record": "10-3",
    "home_record": "10-3",
-   "spread_home": -3.5,
-   "ml_home": -190,
-   "ml_away": 165,
+   "spread_home": -3.0,
+   "ml_home": -200,
+   "ml_away": 155,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -456,9 +454,9 @@
    },
    "alt_p_home": 0.5496,
    "open_spread_home": -3.5,
-   "p_home": 0.6345,
+   "p_home": 0.6296,
    "pick": "MIN",
-   "pick_prob": 0.6345,
+   "pick_prob": 0.6296,
    "yard": 37,
    "notes": []
   },
@@ -490,7 +488,7 @@
  ],
  "record": {
   "season": 2026,
-  "w": 87,
+  "w": 90,
   "l": 37,
   "weeks": [
    {
@@ -535,7 +533,7 @@
    },
    {
     "week": 15,
-    "w": 6,
+    "w": 9,
     "l": 4
    }
   ]
