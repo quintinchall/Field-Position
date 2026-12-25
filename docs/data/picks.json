@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 16,
- "generated_at": "2026-12-25T05:22+00:00",
+ "generated_at": "2026-12-25T07:36+00:00",
  "alt_label": "Elo",
  "source": "nflverse schedule and lines, The Odds API live lines, Elo from nflverse results",
  "games": [
@@ -43,17 +43,26 @@
    "home": "CHI",
    "away_record": "8-6",
    "home_record": "11-3",
-   "spread_home": -3.5,
-   "ml_home": -177,
-   "ml_away": 150,
+   "spread_home": -3.0,
+   "ml_home": -178,
+   "ml_away": 152,
    "status": "scheduled",
    "neutral": false,
-   "injuries": {},
+   "injuries": {
+    "GB": [
+     "Kamal Hadden (CB) out",
+     "Brandon Cisse (CB) out"
+    ],
+    "CHI": [
+     "Kyler Gordon (CB) out",
+     "Clark Phillips III (CB) out"
+    ]
+   },
    "alt_p_home": 0.7071,
    "open_spread_home": -3.5,
-   "p_home": 0.615,
+   "p_home": 0.6174,
    "pick": "CHI",
-   "pick_prob": 0.615,
+   "pick_prob": 0.6174,
    "yard": 38,
    "notes": []
   },
@@ -69,7 +78,13 @@
    "ml_away": -177,
    "status": "scheduled",
    "neutral": false,
-   "injuries": {},
+   "injuries": {
+    "BUF": [
+     "Zane Durant (DE) out",
+     "Landon Jackson (DE) out",
+     "Keleki Latu (TE) out"
+    ]
+   },
    "alt_p_home": 0.4287,
    "open_spread_home": 3.0,
    "p_home": 0.3859,
@@ -90,7 +105,16 @@
    "ml_away": 165,
    "status": "scheduled",
    "neutral": false,
-   "injuries": {},
+   "injuries": {
+    "LA": [
+     "Davante Adams (WR) out"
+    ],
+    "SEA": [
+     "Zach Charbonnet (RB) out",
+     "Julian Neal (CB) out",
+     "Josh Jobe (CB) out"
+    ]
+   },
    "alt_p_home": 0.6345,
    "open_spread_home": -3.5,
    "p_home": 0.6366,
@@ -107,17 +131,24 @@
    "away_record": "9-5",
    "home_record": "4-10",
    "spread_home": 7.5,
-   "ml_home": 310,
+   "ml_home": 308,
    "ml_away": -390,
    "status": "scheduled",
    "neutral": false,
-   "injuries": {},
+   "injuries": {
+    "CIN": [
+     "Cedric Johnson (DE) out"
+    ],
+    "IND": [
+     "Justin Walley (CB) out"
+    ]
+   },
    "alt_p_home": 0.3283,
    "open_spread_home": 7.0,
-   "p_home": 0.2346,
+   "p_home": 0.2354,
    "pick": "CIN",
-   "pick_prob": 0.7654,
-   "yard": 23,
+   "pick_prob": 0.7646,
+   "yard": 24,
    "notes": []
   },
   {
@@ -132,7 +163,15 @@
    "ml_away": 270,
    "status": "scheduled",
    "neutral": false,
-   "injuries": {},
+   "injuries": {
+    "WAS": [
+     "Treylon Burks (WR) out",
+     "Charles Omenihu (DE) out"
+    ],
+    "MIN": [
+     "Josh Oliver (TE) out"
+    ]
+   },
    "alt_p_home": 0.7603,
    "open_spread_home": -7.0,
    "p_home": 0.7409,
