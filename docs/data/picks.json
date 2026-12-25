@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 16,
- "generated_at": "2026-12-25T03:25+00:00",
+ "generated_at": "2026-12-25T05:22+00:00",
  "alt_label": "Elo",
  "source": "nflverse schedule and lines, The Odds API live lines, Elo from nflverse results",
  "games": [
@@ -10,12 +10,12 @@
    "kickoff": "2026-12-24T20:15",
    "away": "HOU",
    "home": "PHI",
-   "away_record": "5-9",
-   "home_record": "4-10",
-   "spread_home": 3.5,
-   "ml_home": 175,
-   "ml_away": -226,
-   "status": "scheduled",
+   "away_record": "6-9",
+   "home_record": "4-11",
+   "spread_home": 6.5,
+   "ml_home": 235.0,
+   "ml_away": -287.0,
+   "status": "final",
    "neutral": false,
    "injuries": {
     "HOU": [
@@ -27,18 +27,14 @@
      "Saquon Barkley (RB) out"
     ]
    },
-   "alt_p_home": 0.361,
+   "alt_p_home": 0.332,
    "open_spread_home": 7.0,
-   "p_home": 0.3441,
+   "p_home": 0.287,
    "pick": "HOU",
-   "pick_prob": 0.6559,
-   "yard": 34,
-   "notes": [
-    {
-     "kind": "move",
-     "text": "Moved 3.5 pts toward PHI since open (PHI +7 to PHI +3.5)."
-    }
-   ]
+   "pick_prob": 0.713,
+   "yard": 29,
+   "notes": [],
+   "winner": "HOU"
   },
   {
    "id": "2026_16_GB_CHI",
@@ -48,16 +44,16 @@
    "away_record": "8-6",
    "home_record": "11-3",
    "spread_home": -3.5,
-   "ml_home": -185,
-   "ml_away": 155,
+   "ml_home": -177,
+   "ml_away": 150,
    "status": "scheduled",
    "neutral": false,
    "injuries": {},
    "alt_p_home": 0.7071,
    "open_spread_home": -3.5,
-   "p_home": 0.6234,
+   "p_home": 0.615,
    "pick": "CHI",
-   "pick_prob": 0.6234,
+   "pick_prob": 0.615,
    "yard": 38,
    "notes": []
   },
@@ -70,15 +66,15 @@
    "home_record": "11-3",
    "spread_home": 3.0,
    "ml_home": 149,
-   "ml_away": -175,
+   "ml_away": -177,
    "status": "scheduled",
    "neutral": false,
    "injuries": {},
    "alt_p_home": 0.4287,
    "open_spread_home": 3.0,
-   "p_home": 0.3869,
+   "p_home": 0.3859,
    "pick": "BUF",
-   "pick_prob": 0.6131,
+   "pick_prob": 0.6141,
    "yard": 39,
    "notes": []
   },
@@ -358,7 +354,7 @@
  ],
  "record": {
   "season": 2026,
-  "w": 90,
+  "w": 91,
   "l": 39,
   "weeks": [
    {
@@ -405,6 +401,11 @@
     "week": 15,
     "w": 9,
     "l": 6
+   },
+   {
+    "week": 16,
+    "w": 1,
+    "l": 0
    }
   ]
  },
