@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 16,
- "generated_at": "2026-12-27T23:13+00:00",
+ "generated_at": "2026-12-27T23:46+00:00",
  "alt_label": "Elo",
  "source": "nflverse schedule and lines, The Odds API live lines, Elo from nflverse results",
  "games": [
@@ -388,9 +388,9 @@
    "home": "LV",
    "away_record": "3-11",
    "home_record": "5-9",
-   "spread_home": -13.0,
-   "ml_home": -7000,
-   "ml_away": 1420,
+   "spread_home": -6.5,
+   "ml_home": -1100,
+   "ml_away": 600,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -405,14 +405,14 @@
    },
    "alt_p_home": 0.5978,
    "open_spread_home": -2.5,
-   "p_home": 0.9374,
+   "p_home": 0.8652,
    "pick": "LV",
-   "pick_prob": 0.9374,
-   "yard": 6,
+   "pick_prob": 0.8652,
+   "yard": 13,
    "notes": [
     {
      "kind": "move",
-     "text": "Moved 10.5 pts toward LV since open (LV -2.5 to LV -13)."
+     "text": "Moved 4 pts toward LV since open (LV -2.5 to LV -6.5)."
     }
    ]
   },
@@ -423,9 +423,9 @@
    "home": "KC",
    "away_record": "13-1",
    "home_record": "9-5",
-   "spread_home": -6.0,
-   "ml_home": -350,
-   "ml_away": 300,
+   "spread_home": -5.5,
+   "ml_home": -620,
+   "ml_away": 425,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -440,14 +440,14 @@
    },
    "alt_p_home": 0.3485,
    "open_spread_home": 3.0,
-   "p_home": 0.7568,
+   "p_home": 0.8189,
    "pick": "KC",
-   "pick_prob": 0.7568,
-   "yard": 24,
+   "pick_prob": 0.8189,
+   "yard": 18,
    "notes": [
     {
      "kind": "move",
-     "text": "Line flipped: opened KC +3, now KC -6. Money came in on KC."
+     "text": "Line flipped: opened KC +3, now KC -5.5. Money came in on KC."
     }
    ]
   },
