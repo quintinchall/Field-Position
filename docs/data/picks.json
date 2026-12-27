@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 16,
- "generated_at": "2026-12-26T17:56+00:00",
+ "generated_at": "2026-12-27T18:31+00:00",
  "alt_label": "Elo",
  "source": "nflverse schedule and lines, The Odds API live lines, Elo from nflverse results",
  "games": [
@@ -131,12 +131,12 @@
    "kickoff": "2026-12-26T16:30",
    "away": "CIN",
    "home": "IND",
-   "away_record": "9-5",
-   "home_record": "4-10",
+   "away_record": "10-5",
+   "home_record": "4-11",
    "spread_home": 9.5,
-   "ml_home": 378,
-   "ml_away": -480,
-   "status": "scheduled",
+   "ml_home": 364.0,
+   "ml_away": -470.0,
+   "status": "final",
    "neutral": false,
    "injuries": {
     "CIN": [
@@ -146,30 +146,31 @@
      "Justin Walley (CB) out"
     ]
    },
-   "alt_p_home": 0.3283,
+   "alt_p_home": 0.2836,
    "open_spread_home": 7.0,
-   "p_home": 0.2018,
+   "p_home": 0.2072,
    "pick": "CIN",
-   "pick_prob": 0.7982,
-   "yard": 20,
+   "pick_prob": 0.7928,
+   "yard": 21,
    "notes": [
     {
      "kind": "move",
      "text": "Moved 2.5 pts toward CIN since open (IND +7 to IND +9.5)."
     }
-   ]
+   ],
+   "winner": "CIN"
   },
   {
    "id": "2026_16_WAS_MIN",
    "kickoff": "2026-12-26T20:00",
    "away": "WAS",
    "home": "MIN",
-   "away_record": "6-7-1",
-   "home_record": "10-4",
+   "away_record": "7-7-1",
+   "home_record": "10-5",
    "spread_home": -7.0,
-   "ml_home": -350,
-   "ml_away": 277,
-   "status": "scheduled",
+   "ml_home": -308.0,
+   "ml_away": 250.0,
+   "status": "final",
    "neutral": false,
    "injuries": {
     "WAS": [
@@ -180,13 +181,14 @@
      "Josh Oliver (TE) out"
     ]
    },
-   "alt_p_home": 0.7603,
+   "alt_p_home": 0.68,
    "open_spread_home": -7.0,
-   "p_home": 0.7457,
+   "p_home": 0.7254,
    "pick": "MIN",
-   "pick_prob": 0.7457,
-   "yard": 25,
-   "notes": []
+   "pick_prob": 0.7254,
+   "yard": 27,
+   "notes": [],
+   "winner": "WAS"
   },
   {
    "id": "2026_16_ARI_NO",
@@ -195,9 +197,9 @@
    "home": "NO",
    "away_record": "4-10",
    "home_record": "4-10",
-   "spread_home": -6.5,
-   "ml_home": -275,
-   "ml_away": 226,
+   "spread_home": -3.5,
+   "ml_home": -192,
+   "ml_away": 150,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -212,11 +214,16 @@
    },
    "alt_p_home": 0.6644,
    "open_spread_home": -6.0,
-   "p_home": 0.7051,
+   "p_home": 0.6218,
    "pick": "NO",
-   "pick_prob": 0.7051,
-   "yard": 29,
-   "notes": []
+   "pick_prob": 0.6218,
+   "yard": 38,
+   "notes": [
+    {
+     "kind": "move",
+     "text": "Moved 2.5 pts toward ARI since open (NO -6 to NO -3.5)."
+    }
+   ]
   },
   {
    "id": "2026_16_CAR_PIT",
@@ -225,9 +232,9 @@
    "home": "PIT",
    "away_record": "8-6",
    "home_record": "8-5-1",
-   "spread_home": 3.0,
-   "ml_home": 130,
-   "ml_away": -155,
+   "spread_home": 2.5,
+   "ml_home": 115,
+   "ml_away": -136,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -237,16 +244,21 @@
     "PIT": [
      "Mason Rudolph (QB) out",
      "Sean Murphy-Bunting (CB) out",
-     "Donte Kent (CB) out"
+     "Pat Freiermuth (TE) out"
     ]
    },
    "alt_p_home": 0.5989,
    "open_spread_home": 3.0,
-   "p_home": 0.417,
+   "p_home": 0.4466,
    "pick": "CAR",
-   "pick_prob": 0.583,
-   "yard": 42,
-   "notes": []
+   "pick_prob": 0.5534,
+   "yard": 45,
+   "notes": [
+    {
+     "kind": "flip",
+     "text": "Coin flip. In a confidence pool this belongs in a low-point slot."
+    }
+   ]
   },
   {
    "id": "2026_16_CLE_BAL",
@@ -255,9 +267,9 @@
    "home": "BAL",
    "away_record": "8-6",
    "home_record": "4-9-1",
-   "spread_home": -3.0,
-   "ml_home": -168,
-   "ml_away": 143,
+   "spread_home": -3.5,
+   "ml_home": -195,
+   "ml_away": 152,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -270,11 +282,16 @@
    },
    "alt_p_home": 0.4953,
    "open_spread_home": -2.5,
-   "p_home": 0.6037,
+   "p_home": 0.6249,
    "pick": "BAL",
-   "pick_prob": 0.6037,
-   "yard": 40,
-   "notes": []
+   "pick_prob": 0.6249,
+   "yard": 38,
+   "notes": [
+    {
+     "kind": "move",
+     "text": "Moved 1 pt toward BAL since open (BAL -2.5 to BAL -3.5)."
+    }
+   ]
   },
   {
    "id": "2026_16_LAC_MIA",
@@ -283,9 +300,9 @@
    "home": "MIA",
    "away_record": "2-12",
    "home_record": "1-13",
-   "spread_home": 4.0,
-   "ml_home": 185,
-   "ml_away": -225,
+   "spread_home": 4.5,
+   "ml_home": 190,
+   "ml_away": -250,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -298,10 +315,10 @@
    },
    "alt_p_home": 0.4419,
    "open_spread_home": 4.0,
-   "p_home": 0.3364,
+   "p_home": 0.3256,
    "pick": "LAC",
-   "pick_prob": 0.6636,
-   "yard": 34,
+   "pick_prob": 0.6744,
+   "yard": 33,
    "notes": []
   },
   {
@@ -311,9 +328,9 @@
    "home": "NYJ",
    "away_record": "8-6",
    "home_record": "5-9",
-   "spread_home": -2.5,
-   "ml_home": -142,
-   "ml_away": 120,
+   "spread_home": -6.5,
+   "ml_home": -325,
+   "ml_away": 230,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -327,11 +344,16 @@
    },
    "alt_p_home": 0.3207,
    "open_spread_home": -2.5,
-   "p_home": 0.5635,
+   "p_home": 0.7162,
    "pick": "NYJ",
-   "pick_prob": 0.5635,
-   "yard": 44,
-   "notes": []
+   "pick_prob": 0.7162,
+   "yard": 28,
+   "notes": [
+    {
+     "kind": "move",
+     "text": "Moved 4 pts toward NYJ since open (NYJ -2.5 to NYJ -6.5)."
+    }
+   ]
   },
   {
    "id": "2026_16_TB_ATL",
@@ -340,9 +362,9 @@
    "home": "ATL",
    "away_record": "5-9",
    "home_record": "4-10",
-   "spread_home": 3.0,
-   "ml_home": 146,
-   "ml_away": -172,
+   "spread_home": 6.5,
+   "ml_home": 251,
+   "ml_away": -335,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -357,11 +379,16 @@
    },
    "alt_p_home": 0.505,
    "open_spread_home": 3.0,
-   "p_home": 0.3913,
+   "p_home": 0.27,
    "pick": "TB",
-   "pick_prob": 0.6087,
-   "yard": 39,
-   "notes": []
+   "pick_prob": 0.73,
+   "yard": 27,
+   "notes": [
+    {
+     "kind": "move",
+     "text": "Moved 3.5 pts toward TB since open (ATL +3 to ATL +6.5)."
+    }
+   ]
   },
   {
    "id": "2026_16_TEN_LV",
@@ -371,8 +398,8 @@
    "away_record": "3-11",
    "home_record": "5-9",
    "spread_home": -3.0,
-   "ml_home": -157,
-   "ml_away": 133,
+   "ml_home": -155,
+   "ml_away": 134,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -387,9 +414,9 @@
    },
    "alt_p_home": 0.5978,
    "open_spread_home": -2.5,
-   "p_home": 0.5874,
+   "p_home": 0.5872,
    "pick": "LV",
-   "pick_prob": 0.5874,
+   "pick_prob": 0.5872,
    "yard": 41,
    "notes": []
   },
@@ -401,8 +428,8 @@
    "away_record": "13-1",
    "home_record": "9-5",
    "spread_home": 2.5,
-   "ml_home": 132,
-   "ml_away": -155,
+   "ml_home": 128,
+   "ml_away": -148,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -417,10 +444,10 @@
    },
    "alt_p_home": 0.3485,
    "open_spread_home": 3.0,
-   "p_home": 0.4149,
+   "p_home": 0.4236,
    "pick": "SF",
-   "pick_prob": 0.5851,
-   "yard": 41,
+   "pick_prob": 0.5764,
+   "yard": 42,
    "notes": []
   },
   {
@@ -430,9 +457,9 @@
    "home": "DAL",
    "away_record": "10-4",
    "home_record": "5-9",
-   "spread_home": 4.0,
-   "ml_home": 175,
-   "ml_away": -205,
+   "spread_home": 3.0,
+   "ml_home": 158,
+   "ml_away": -184,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -446,11 +473,16 @@
    },
    "alt_p_home": 0.2681,
    "open_spread_home": 4.0,
-   "p_home": 0.3511,
+   "p_home": 0.3743,
    "pick": "JAX",
-   "pick_prob": 0.6489,
-   "yard": 35,
-   "notes": []
+   "pick_prob": 0.6257,
+   "yard": 37,
+   "notes": [
+    {
+     "kind": "move",
+     "text": "Moved 1 pt toward DAL since open (DAL +4 to DAL +3)."
+    }
+   ]
   },
   {
    "id": "2026_16_NYG_DET",
@@ -460,24 +492,30 @@
    "away_record": "8-5-1",
    "home_record": "11-3",
    "spread_home": -6.0,
-   "ml_home": -272,
-   "ml_away": 221,
+   "ml_home": -275,
+   "ml_away": 230,
    "status": "scheduled",
    "neutral": false,
-   "injuries": {},
+   "injuries": {
+    "NYG": [
+     "Paulson Adebo (CB) out",
+     "Deonte Banks (CB) out",
+     "Darnell Mooney (WR) out"
+    ]
+   },
    "alt_p_home": 0.7532,
    "open_spread_home": -6.0,
-   "p_home": 0.7012,
+   "p_home": 0.7076,
    "pick": "DET",
-   "pick_prob": 0.7012,
-   "yard": 30,
+   "pick_prob": 0.7076,
+   "yard": 29,
    "notes": []
   }
  ],
  "record": {
   "season": 2026,
-  "w": 94,
-  "l": 39,
+  "w": 95,
+  "l": 40,
   "weeks": [
    {
     "week": 6,
@@ -526,8 +564,8 @@
    },
    {
     "week": 16,
-    "w": 4,
-    "l": 0
+    "w": 5,
+    "l": 1
    }
   ]
  },

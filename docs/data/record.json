@@ -1096,14 +1096,16 @@
     "home": "IND",
     "pick": "CIN",
     "prob": 0.7982,
-    "locked_at": "2026-12-26T17:56+00:00"
+    "locked_at": "2026-12-26T17:56+00:00",
+    "winner": "CIN"
    },
    "2026_16_WAS_MIN": {
     "away": "WAS",
     "home": "MIN",
     "pick": "MIN",
     "prob": 0.7457,
-    "locked_at": "2026-12-26T17:56+00:00"
+    "locked_at": "2026-12-26T17:56+00:00",
+    "winner": "WAS"
    },
    "2026_16_ARI_NO": {
     "away": "ARI",
@@ -1151,29 +1153,29 @@
     "away": "TEN",
     "home": "LV",
     "pick": "LV",
-    "prob": 0.5874,
-    "locked_at": "2026-12-26T17:56+00:00"
+    "prob": 0.5872,
+    "locked_at": "2026-12-27T18:31+00:00"
    },
    "2026_16_SF_KC": {
     "away": "SF",
     "home": "KC",
     "pick": "SF",
-    "prob": 0.5851,
-    "locked_at": "2026-12-26T17:56+00:00"
+    "prob": 0.5764,
+    "locked_at": "2026-12-27T18:31+00:00"
    },
    "2026_16_JAX_DAL": {
     "away": "JAX",
     "home": "DAL",
     "pick": "JAX",
-    "prob": 0.6489,
-    "locked_at": "2026-12-26T17:56+00:00"
+    "prob": 0.6257,
+    "locked_at": "2026-12-27T18:31+00:00"
    },
    "2026_16_NYG_DET": {
     "away": "NYG",
     "home": "DET",
     "pick": "DET",
-    "prob": 0.7012,
-    "locked_at": "2026-12-26T17:56+00:00"
+    "prob": 0.7076,
+    "locked_at": "2026-12-27T18:31+00:00"
    }
   }
  }
