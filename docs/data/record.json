@@ -1128,7 +1128,8 @@
     "home": "BAL",
     "pick": "BAL",
     "prob": 0.6037,
-    "locked_at": "2026-12-26T17:56+00:00"
+    "locked_at": "2026-12-26T17:56+00:00",
+    "winner": "BAL"
    },
    "2026_16_LAC_MIA": {
     "away": "LAC",
@@ -1172,15 +1173,15 @@
     "away": "JAX",
     "home": "DAL",
     "pick": "JAX",
-    "prob": 0.6216,
-    "locked_at": "2026-12-27T21:25+00:00"
+    "prob": 0.614,
+    "locked_at": "2026-12-27T23:13+00:00"
    },
    "2026_16_NYG_DET": {
     "away": "NYG",
     "home": "DET",
     "pick": "DET",
-    "prob": 0.7086,
-    "locked_at": "2026-12-27T21:25+00:00"
+    "prob": 0.7092,
+    "locked_at": "2026-12-27T23:13+00:00"
    }
   }
  }
