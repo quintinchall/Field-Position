@@ -1153,29 +1153,29 @@
     "away": "TEN",
     "home": "LV",
     "pick": "LV",
-    "prob": 0.5872,
-    "locked_at": "2026-12-27T18:31+00:00"
+    "prob": 0.5635,
+    "locked_at": "2026-12-27T20:59+00:00"
    },
    "2026_16_SF_KC": {
     "away": "SF",
     "home": "KC",
     "pick": "SF",
-    "prob": 0.5764,
-    "locked_at": "2026-12-27T18:31+00:00"
+    "prob": 0.5325,
+    "locked_at": "2026-12-27T20:59+00:00"
    },
    "2026_16_JAX_DAL": {
     "away": "JAX",
     "home": "DAL",
     "pick": "JAX",
-    "prob": 0.6257,
-    "locked_at": "2026-12-27T18:31+00:00"
+    "prob": 0.6216,
+    "locked_at": "2026-12-27T20:59+00:00"
    },
    "2026_16_NYG_DET": {
     "away": "NYG",
     "home": "DET",
     "pick": "DET",
-    "prob": 0.7076,
-    "locked_at": "2026-12-27T18:31+00:00"
+    "prob": 0.7086,
+    "locked_at": "2026-12-27T20:59+00:00"
    }
   }
  }
