@@ -1160,14 +1160,16 @@
     "home": "LV",
     "pick": "LV",
     "prob": 0.5635,
-    "locked_at": "2026-12-27T20:59+00:00"
+    "locked_at": "2026-12-27T20:59+00:00",
+    "winner": "LV"
    },
    "2026_16_SF_KC": {
     "away": "SF",
     "home": "KC",
     "pick": "SF",
     "prob": 0.5325,
-    "locked_at": "2026-12-27T20:59+00:00"
+    "locked_at": "2026-12-27T20:59+00:00",
+    "winner": "KC"
    },
    "2026_16_JAX_DAL": {
     "away": "JAX",
@@ -1180,8 +1182,8 @@
     "away": "NYG",
     "home": "DET",
     "pick": "DET",
-    "prob": 0.7092,
-    "locked_at": "2026-12-27T23:46+00:00"
+    "prob": 0.7213,
+    "locked_at": "2026-12-28T03:24+00:00"
    }
   }
  }
