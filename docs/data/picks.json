@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 16,
- "generated_at": "2026-12-28T03:24+00:00",
+ "generated_at": "2026-12-28T05:37+00:00",
  "alt_label": "Elo",
  "source": "nflverse schedule and lines, The Odds API live lines, Elo from nflverse results",
  "games": [
@@ -457,12 +457,12 @@
    "kickoff": "2026-12-27T20:20",
    "away": "JAX",
    "home": "DAL",
-   "away_record": "10-4",
-   "home_record": "5-9",
-   "spread_home": 1.5,
-   "ml_home": 100,
-   "ml_away": -119,
-   "status": "scheduled",
+   "away_record": "11-4",
+   "home_record": "5-10",
+   "spread_home": 3.0,
+   "ml_home": 138.0,
+   "ml_away": -163.0,
+   "status": "final",
    "neutral": false,
    "injuries": {
     "JAX": [
@@ -473,22 +473,19 @@
      "Camden Brown (WR) out"
     ]
    },
-   "alt_p_home": 0.2681,
+   "alt_p_home": 0.2468,
    "open_spread_home": 4.0,
-   "p_home": 0.4792,
+   "p_home": 0.404,
    "pick": "JAX",
-   "pick_prob": 0.5208,
-   "yard": 48,
+   "pick_prob": 0.596,
+   "yard": 40,
    "notes": [
     {
      "kind": "move",
-     "text": "Moved 2.5 pts toward DAL since open (DAL +4 to DAL +1.5)."
-    },
-    {
-     "kind": "flip",
-     "text": "Coin flip. In a confidence pool this belongs in a low-point slot."
+     "text": "Moved 1 pt toward DAL since open (DAL +4 to DAL +3)."
     }
-   ]
+   ],
+   "winner": "JAX"
   },
   {
    "id": "2026_16_NYG_DET",
@@ -498,8 +495,8 @@
    "away_record": "8-5-1",
    "home_record": "11-3",
    "spread_home": -6.5,
-   "ml_home": -300,
-   "ml_away": 245,
+   "ml_home": -305,
+   "ml_away": 249,
    "status": "scheduled",
    "neutral": false,
    "injuries": {
@@ -511,16 +508,16 @@
    },
    "alt_p_home": 0.7532,
    "open_spread_home": -6.0,
-   "p_home": 0.7213,
+   "p_home": 0.7244,
    "pick": "DET",
-   "pick_prob": 0.7213,
+   "pick_prob": 0.7244,
    "yard": 28,
    "notes": []
   }
  ],
  "record": {
   "season": 2026,
-  "w": 102,
+  "w": 103,
   "l": 41,
   "weeks": [
    {
@@ -570,7 +567,7 @@
    },
    {
     "week": 16,
-    "w": 12,
+    "w": 13,
     "l": 2
    }
   ]

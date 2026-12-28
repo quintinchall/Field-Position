@@ -1176,14 +1176,15 @@
     "home": "DAL",
     "pick": "JAX",
     "prob": 0.614,
-    "locked_at": "2026-12-27T23:46+00:00"
+    "locked_at": "2026-12-27T23:46+00:00",
+    "winner": "JAX"
    },
    "2026_16_NYG_DET": {
     "away": "NYG",
     "home": "DET",
     "pick": "DET",
-    "prob": 0.7213,
-    "locked_at": "2026-12-28T03:24+00:00"
+    "prob": 0.7244,
+    "locked_at": "2026-12-28T05:37+00:00"
    }
   }
  }
