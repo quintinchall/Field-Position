@@ -1194,112 +1194,112 @@
     "home": "CIN",
     "pick": "CIN",
     "prob": 0.7815,
-    "locked_at": "2026-12-29T04:59+00:00"
+    "locked_at": "2026-12-29T06:37+00:00"
    },
    "2026_17_WAS_JAX": {
     "away": "WAS",
     "home": "JAX",
     "pick": "JAX",
     "prob": 0.7335,
-    "locked_at": "2026-12-29T04:59+00:00"
+    "locked_at": "2026-12-29T06:37+00:00"
    },
    "2026_17_KC_LAC": {
     "away": "KC",
     "home": "LAC",
     "pick": "KC",
     "prob": 0.7472,
-    "locked_at": "2026-12-29T04:59+00:00"
+    "locked_at": "2026-12-29T06:37+00:00"
    },
    "2026_17_BUF_MIA": {
     "away": "BUF",
     "home": "MIA",
     "pick": "BUF",
     "prob": 0.9157,
-    "locked_at": "2026-12-29T04:59+00:00"
+    "locked_at": "2026-12-29T06:37+00:00"
    },
    "2026_17_IND_CLE": {
     "away": "IND",
     "home": "CLE",
     "pick": "CLE",
     "prob": 0.6704,
-    "locked_at": "2026-12-29T04:59+00:00"
+    "locked_at": "2026-12-29T06:37+00:00"
    },
    "2026_17_LA_TB": {
     "away": "LA",
     "home": "TB",
     "pick": "LA",
-    "prob": 0.637,
-    "locked_at": "2026-12-29T04:59+00:00"
+    "prob": 0.6403,
+    "locked_at": "2026-12-29T06:37+00:00"
    },
    "2026_17_MIN_NYJ": {
     "away": "MIN",
     "home": "NYJ",
     "pick": "MIN",
     "prob": 0.6548,
-    "locked_at": "2026-12-29T04:59+00:00"
+    "locked_at": "2026-12-29T06:37+00:00"
    },
    "2026_17_NO_ATL": {
     "away": "NO",
     "home": "ATL",
     "pick": "NO",
     "prob": 0.5991,
-    "locked_at": "2026-12-29T04:59+00:00"
+    "locked_at": "2026-12-29T06:37+00:00"
    },
    "2026_17_NYG_DAL": {
     "away": "NYG",
     "home": "DAL",
     "pick": "DAL",
-    "prob": 0.5912,
-    "locked_at": "2026-12-29T04:59+00:00"
+    "prob": 0.595,
+    "locked_at": "2026-12-29T06:37+00:00"
    },
    "2026_17_PIT_TEN": {
     "away": "PIT",
     "home": "TEN",
     "pick": "PIT",
     "prob": 0.5325,
-    "locked_at": "2026-12-29T04:59+00:00"
+    "locked_at": "2026-12-29T06:37+00:00"
    },
    "2026_17_SEA_CAR": {
     "away": "SEA",
     "home": "CAR",
     "pick": "SEA",
     "prob": 0.6164,
-    "locked_at": "2026-12-29T04:59+00:00"
+    "locked_at": "2026-12-29T06:37+00:00"
    },
    "2026_17_LV_ARI": {
     "away": "LV",
     "home": "ARI",
     "pick": "LV",
     "prob": 0.6947,
-    "locked_at": "2026-12-29T04:59+00:00"
+    "locked_at": "2026-12-29T06:37+00:00"
    },
    "2026_17_DET_CHI": {
     "away": "DET",
     "home": "CHI",
     "pick": "CHI",
-    "prob": 0.6565,
-    "locked_at": "2026-12-29T04:59+00:00"
+    "prob": 0.6539,
+    "locked_at": "2026-12-29T06:37+00:00"
    },
    "2026_17_PHI_SF": {
     "away": "PHI",
     "home": "SF",
     "pick": "SF",
     "prob": 0.9157,
-    "locked_at": "2026-12-29T04:59+00:00"
+    "locked_at": "2026-12-29T06:37+00:00"
    },
    "2026_17_DEN_NE": {
     "away": "DEN",
     "home": "NE",
     "pick": "DEN",
     "prob": 0.5963,
-    "locked_at": "2026-12-29T04:59+00:00"
+    "locked_at": "2026-12-29T06:37+00:00"
    },
    "2026_17_HOU_GB": {
     "away": "HOU",
     "home": "GB",
     "pick": "GB",
-    "prob": 0.6348,
-    "locked_at": "2026-12-29T04:59+00:00"
+    "prob": 0.634,
+    "locked_at": "2026-12-29T06:37+00:00"
    }
   }
  }
