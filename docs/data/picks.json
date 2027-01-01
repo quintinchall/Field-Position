@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 17,
- "generated_at": "2027-01-01T06:04+00:00",
+ "generated_at": "2027-01-01T08:05+00:00",
  "alt_label": "Elo",
  "source": "nflverse schedule and lines, The Odds API live lines, Elo from nflverse results",
  "games": [
@@ -54,7 +54,15 @@
    "ml_away": 252,
    "status": "scheduled",
    "neutral": false,
-   "injuries": {},
+   "injuries": {
+    "WAS": [
+     "Treylon Burks (WR) out"
+    ],
+    "JAX": [
+     "Zach Durfee (DE) out",
+     "Brian Thomas Jr. (WR) out"
+    ]
+   },
    "alt_p_home": 0.7712,
    "open_spread_home": -7.0,
    "p_home": 0.7269,
@@ -75,7 +83,13 @@
    "ml_away": -385,
    "status": "scheduled",
    "neutral": false,
-   "injuries": {},
+   "injuries": {
+    "KC": [
+     "Xavier Worthy (WR) out",
+     "Jadon Canady (CB) out",
+     "Felix Anudike-Uzomah (DE) out"
+    ]
+   },
    "alt_p_home": 0.2671,
    "open_spread_home": 7.0,
    "p_home": 0.24,
@@ -161,15 +175,15 @@
    "home_record": "6-9",
    "spread_home": 4.0,
    "ml_home": 168,
-   "ml_away": -200,
+   "ml_away": -202,
    "status": "scheduled",
    "neutral": false,
    "injuries": {},
    "alt_p_home": 0.3823,
    "open_spread_home": 4.5,
-   "p_home": 0.3589,
+   "p_home": 0.3581,
    "pick": "MIN",
-   "pick_prob": 0.6411,
+   "pick_prob": 0.6419,
    "yard": 36,
    "notes": []
   },
