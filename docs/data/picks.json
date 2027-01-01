@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 17,
- "generated_at": "2027-01-01T04:05+00:00",
+ "generated_at": "2027-01-01T06:04+00:00",
  "alt_label": "Elo",
  "source": "nflverse schedule and lines, The Odds API live lines, Elo from nflverse results",
  "games": [
@@ -10,12 +10,12 @@
    "kickoff": "2026-12-31T20:15",
    "away": "BAL",
    "home": "CIN",
-   "away_record": "5-9-1",
-   "home_record": "10-5",
-   "spread_home": -1.5,
-   "ml_home": -122,
-   "ml_away": -104,
-   "status": "scheduled",
+   "away_record": "5-10-1",
+   "home_record": "11-5",
+   "spread_home": -10.5,
+   "ml_home": -586.0,
+   "ml_away": 437.0,
+   "status": "final",
    "neutral": false,
    "injuries": {
     "BAL": [
@@ -28,22 +28,19 @@
      "Cedric Johnson (DE) out"
     ]
    },
-   "alt_p_home": 0.7167,
+   "alt_p_home": 0.7417,
    "open_spread_home": -8.5,
-   "p_home": 0.5188,
+   "p_home": 0.821,
    "pick": "CIN",
-   "pick_prob": 0.5188,
-   "yard": 48,
+   "pick_prob": 0.821,
+   "yard": 18,
    "notes": [
     {
      "kind": "move",
-     "text": "Moved 7 pts toward BAL since open (CIN -8.5 to CIN -1.5)."
-    },
-    {
-     "kind": "flip",
-     "text": "Coin flip. In a confidence pool this belongs in a low-point slot."
+     "text": "Moved 2 pts toward CIN since open (CIN -8.5 to CIN -10.5)."
     }
-   ]
+   ],
+   "winner": "CIN"
   },
   {
    "id": "2026_17_WAS_JAX",
@@ -142,16 +139,16 @@
    "away_record": "8-7",
    "home_record": "6-9",
    "spread_home": 4.0,
-   "ml_home": 166,
+   "ml_home": 170,
    "ml_away": -200,
    "status": "scheduled",
    "neutral": false,
    "injuries": {},
    "alt_p_home": 0.3774,
    "open_spread_home": 4.0,
-   "p_home": 0.3606,
+   "p_home": 0.3571,
    "pick": "LA",
-   "pick_prob": 0.6394,
+   "pick_prob": 0.6429,
    "yard": 36,
    "notes": []
   },
@@ -235,16 +232,16 @@
    "away_record": "8-6-1",
    "home_record": "3-12",
    "spread_home": 2.5,
-   "ml_home": 123,
+   "ml_home": 124,
    "ml_away": -145,
    "status": "scheduled",
    "neutral": false,
    "injuries": {},
    "alt_p_home": 0.2683,
    "open_spread_home": 1.5,
-   "p_home": 0.4311,
+   "p_home": 0.43,
    "pick": "PIT",
-   "pick_prob": 0.5689,
+   "pick_prob": 0.57,
    "yard": 43,
    "notes": [
     {
@@ -397,7 +394,7 @@
  ],
  "record": {
   "season": 2026,
-  "w": 104,
+  "w": 105,
   "l": 41,
   "weeks": [
    {
@@ -449,6 +446,11 @@
     "week": 16,
     "w": 14,
     "l": 2
+   },
+   {
+    "week": 17,
+    "w": 1,
+    "l": 0
    }
   ]
  },
